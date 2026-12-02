@@ -1,0 +1,27 @@
+{
+  "status": "PASSED",
+  "days": 5,
+  "labs": 8,
+  "native_stage_checks": 76,
+  "code_cells": 34,
+  "host": "Google Colab hosted runtime",
+  "python": "3.12.13",
+  "fact_rows": 75,
+  "fare_sar": "1880.60",
+  "cities": {
+    "Riyadh": {
+      "trips": 25,
+      "fare_sar": "585.00"
+    },
+    "Jeddah": {
+      "trips": 25,
+      "fare_sar": "625.20"
+    },
+    "Dammam": {
+      "trips": 25,
+      "fare_sar": "670.40"
+    }
+  },
+  "archive_sha256": "00d65213b732688802b46ebdb00b301fb95ee3353757ed5d6466aa8fb1ca80ec",
+  "source_revision": "158728244de392d27144dfc90bdb51c5dae494b4"
+}
