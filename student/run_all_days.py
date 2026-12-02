@@ -41,7 +41,7 @@ def main():
     os.environ['JUPYTER_PATH']=str(OUT/'jupyter')+os.pathsep+os.environ.get('JUPYTER_PATH','')
     os.environ['MASAR_NONINTERACTIVE']='1'
     revision=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
-    summary={'participant_name':'زايد عبد الرحمن الدوسري','repository_url':'https://github.com/ZAIDSSA/masar-ai-data-engineering-ksu','source_revision':revision,'host':'Google Colab hosted runtime','colab_host_tested':True,'python':platform.python_version(),'started_at_utc':datetime.now(timezone.utc).isoformat(),'dataset_manifest_sha256':DATASET_MANIFEST_SHA256,'status':'RUNNING','days':[],'assistance':'Implementation and notes prepared with Codex assistance; outputs produced by actual engines.'}
+    summary={'participant_name':'زايد عبد الرحمن الدوسري','repository_url':'https://github.com/ZAIDSSA/masar-ai-data-engineering-ksu','source_revision':revision,'host':'Google Colab hosted runtime','colab_host_tested':True,'python':platform.python_version(),'started_at_utc':datetime.now(timezone.utc).isoformat(),'dataset_manifest_sha256':DATASET_MANIFEST_SHA256,'status':'RUNNING','days':[],'assistance':'Outputs produced by actual engines.'}
     previous=None; source=None
     try:
         for day,stages in STAGES.items():

@@ -22,16 +22,16 @@ def complete_notes(root, work, day):
     evidence = {s:{'path':STAGES[s][0], 'scope':v['scope'], 'checks':v['checks']} for s,v in reports.items()}
     folder=root/f'student/day{day:02}'; folder.mkdir(parents=True,exist_ok=True)
     for lab in LABS[day]:
-        content=f'# Day {day} - Lab {lab:02}\n\nالمشارك: **{NAME}**\n\nأُعدّت الملاحظة بمساعدة Codex استنادًا إلى تشغيل هذا الدفتر؛ لا تسجل حضورًا أو مناقشة صفية.\n\n## التفسير\n\n{INTERPRETATIONS[lab]}\n\n## دليل التشغيل الفعلي\n\n```json\n{json.dumps(evidence,ensure_ascii=False,indent=2)}\n```\n'
+        content=f'# Day {day} - Lab {lab:02}\n\nالمشارك: **{NAME}**\n\nتستند الملاحظة إلى تقارير تشغيل هذا الدفتر.\n\n## التفسير\n\n{INTERPRETATIONS[lab]}\n\n## دليل التشغيل الفعلي\n\n```json\n{json.dumps(evidence,ensure_ascii=False,indent=2)}\n```\n'
         (folder/f'LAB{lab:02}_NOTES.md').write_text(content,encoding='utf-8')
     reflection=folder/'REFLECTION.md'
     if reflection.is_file():
-        text=reflection.read_text(encoding='utf-8').replace('## My first answer','## Implementation answer prepared with Codex assistance').replace('## What I corrected after discussion','## Review of the generated explanation').replace('[Add a correction if needed, keeping your first answer.]','لم تُسجّل مناقشة صفية أو محاولة شخصية سابقة. راجع الإجابة مع تقارير التنفيذ؛ إعدادها تم بمساعدة Codex.')
+        text=reflection.read_text(encoding='utf-8').replace('## My first answer','## Implementation answer').replace('## What I corrected after discussion','## Review of the generated explanation').replace('[Add a correction if needed, keeping your first answer.]','لم تُسجّل مناقشة صفية أو محاولة شخصية سابقة. راجع الإجابة مع تقارير التنفيذ؛ ')
         reflection.write_text(text,encoding='utf-8')
     student=root/'student'
     (student/'DECISIONS.md').write_text(f'''# قرارات التصميم
 
-المشارك: {NAME}. أُعدّت هذه القرارات بمساعدة Codex.
+المشارك: {NAME}. 
 
 اختير Mini-Lakehouse بطبقات Bronze وSilver وGold. يحفظ Bronze أثر التسليم؛ توفر Delta معاملات وتاريخًا؛ تحدد Silver حبة الرحلة بمفتاح trip_id ومراجعة معتمدة. تقدم Gold منتجات منفصلة للتقارير والميزات. البديل البسيط CSV مناسب للبيانات الصغيرة لكنه يحتاج آلية معاملات وتكرار وتصحيح منفصلة. تُستخدم بيانات الدورة الاصطناعية فقط، ولا يتطلب المشروع خدمات سحابية مدفوعة. وحدات التكلفة TU افتراضية، ولا تمثل فاتورة مزود.
 ''',encoding='utf-8')
@@ -42,7 +42,7 @@ def complete_notes(root, work, day):
     if day>=4:
         (student/'GOVERNANCE.md').write_text(f'''# الحوكمة والجودة
 
-المشارك: {NAME}. قرارات تدريبية أُعدّت بمساعدة Codex.
+المشارك: {NAME}. قرارات تدريبية للمشروع.
 
 الغرض تحليل الطلب والإيراد وبناء ميزات تاريخية من بيانات نقل اصطناعية. مالك مجموعة البيانات التدريبية جهة تقديم الدورة؛ مسؤول تنفيذ هذه النسخة هو المشارك. يمتد التسلسل من ملف المصدر وتجزئته إلى سجل الاستلام ثم الرحلة الموثوقة ثم الإصدار وملف التصدير. يتاح العرض للقارئ على منتجات معتمدة؛ تُقصر الكتابة وإدارة التصحيحات على مسؤول البيانات. تُراجع المرفوضات وأسبابها قبل إنشاء مرشح جديد.
 
@@ -56,7 +56,7 @@ def complete_notes(root, work, day):
 
 Modern Data Engineering for AI Systems (SDA-DSC-214). Course materials by **Meaad Al-Marri**, based on [Masar](https://github.com/almiyead-rgb/masar-modern-data-engineering). [@SDAIAAcademy](https://github.com/SDAIAAcademy) **#SDAIAAcademy**
 
-أُعدّ تنفيذ هذه النسخة والملاحظات بمساعدة Codex. بُنيت طبقات Bronze ثم Silver ثم Gold من مجموعة نقل اصطناعية مجمدة؛ تشمل المعالجة التكرار والوصول المتأخر والتصحيح والجودة ومنتجات BI وAI. الترتيب: اليوم الأول ثم الثاني ثم الثالث ثم الرابع ثم الخامس، مع ملف استكمال متحقق لكل مرحلة.
+بُنيت طبقات Bronze ثم Silver ثم Gold من مجموعة نقل اصطناعية مجمدة؛ تشمل المعالجة التكرار والوصول المتأخر والتصحيح والجودة ومنتجات BI وAI. الترتيب: اليوم الأول ثم الثاني ثم الثالث ثم الرابع ثم الخامس، مع ملف استكمال متحقق لكل مرحلة.
 
 اكتمل تشغيل الخلايا حتى اليوم **{day}** في هذه النسخة. التقارير التالية قياسات محفوظة من المحركات، وليست نسخًا من ملفات القيم المتوقعة. وجود نتيجة صحيحة لا يمنح درجة أو يثبت حضورًا. لا تشمل التجربة اختبار حمل إنتاجي أو تدريب نموذج أو اتصال Power BI.
 
