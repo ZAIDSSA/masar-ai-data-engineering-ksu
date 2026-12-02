@@ -14,6 +14,14 @@
 | 4 | 05 + 06 | [اليوم 4](https://colab.research.google.com/github/ZAIDSSA/masar-ai-data-engineering-ksu/blob/main/day04/STUDENT.ipynb) |
 | 5 | 07 + 08 | [اليوم 5](https://colab.research.google.com/github/ZAIDSSA/masar-ai-data-engineering-ksu/blob/main/day05/STUDENT.ipynb) |
 
+## نتائج تشغيل مشروعي
+
+اكتمل تشغيل **الأيام الخمسة واللابات الثمانية** في Google Colab على **Python 3.12.13**. شُغّلت **34 خلية كود** في دفاتر الأيام، ونجح **76 فحصًا للمراحل الفعلية** بما يشمل Spark وDelta وKafka وGreat Expectations، مع تشغيل dbt ونماذجه واختباراته فعليًا.
+
+النتيجة النهائية: **75 رحلة، 1,880.60 ريال، 217 حدث GPS مميزًا، وثمانية منتجات بيانات**. التسميات المستقبلية غير المرصودة تبقى NULL.
+
+[سجل التشغيل الفعلي](student/execution_summary.json) · [مطابقة المتطلبات](student/REQUIREMENTS.md) · [تقارير وجداول اليوم الخامس](student/evidence/day05/) · [الحوكمة](student/GOVERNANCE.md)
+
 ## التنفيذ
 
 يُشغّل المشغّل دفاتر الأيام بالترتيب داخل كولاب بمحركات Spark وDelta وdbt وKafka وGreat Expectations الفعلية. يستخدم نواة جديدة لكل يوم ويتحقق من ملف تسليم اليوم السابق. تُحفظ الدفاتر المنفذة والتقارير وأرشيفات الاستكمال. حالة أي محاولة جديدة تُسجل في `student/execution_summary.json` بعد التشغيل؛ وجود ملفات الدورة وحده لا يثبت نجاح التنفيذ.
