@@ -1,3 +1,27 @@
+# مشروع مسار | زايد عبد الرحمن الدوسري
+
+**Modern Data Engineering for AI Systems (SDA-DSC-214)**  
+المشارك: **زايد عبد الرحمن الدوسري**  
+أكاديمية سدايا: [@SDAIAAcademy](https://github.com/SDAIAAcademy) **#SDAIAAcademy**
+
+[شرح المشروع ونتائج تنفيذه](student/PROJECT_README.md) · [تشغيل الأيام الخمسة في كولاب](https://colab.research.google.com/github/ZAIDSSA/masar-ai-data-engineering-ksu/blob/main/student/RUN_ALL_DAYS.ipynb)
+
+| اليوم | اللابات | افتح نسختي في كولاب |
+|---|---|---|
+| 1 | 01 + 02 | [اليوم 1](https://colab.research.google.com/github/ZAIDSSA/masar-ai-data-engineering-ksu/blob/main/day01/STUDENT.ipynb) |
+| 2 | 03 | [اليوم 2](https://colab.research.google.com/github/ZAIDSSA/masar-ai-data-engineering-ksu/blob/main/day02/STUDENT.ipynb) |
+| 3 | 04 | [اليوم 3](https://colab.research.google.com/github/ZAIDSSA/masar-ai-data-engineering-ksu/blob/main/day03/STUDENT.ipynb) |
+| 4 | 05 + 06 | [اليوم 4](https://colab.research.google.com/github/ZAIDSSA/masar-ai-data-engineering-ksu/blob/main/day04/STUDENT.ipynb) |
+| 5 | 07 + 08 | [اليوم 5](https://colab.research.google.com/github/ZAIDSSA/masar-ai-data-engineering-ksu/blob/main/day05/STUDENT.ipynb) |
+
+## التنفيذ
+
+يُشغّل المشغّل دفاتر الأيام بالترتيب داخل كولاب بمحركات Spark وDelta وdbt وKafka وGreat Expectations الفعلية. يستخدم نواة جديدة لكل يوم ويتحقق من ملف تسليم اليوم السابق. تُحفظ الدفاتر المنفذة والتقارير وأرشيفات الاستكمال. حالة أي محاولة جديدة تُسجل في `student/execution_summary.json` بعد التشغيل؛ وجود ملفات الدورة وحده لا يثبت نجاح التنفيذ.
+
+أُعدّت الملاحظات والإجابات بمساعدة Codex، مع إبقاء بيانات التنفيذ الفعلية منفصلة عن القيم المرجعية. مواد الدورة الأصلية من إعداد **Meaad Al-Marri**، استنادًا إلى [مشروع مسار الأصلي](https://github.com/almiyead-rgb/masar-modern-data-engineering). توثيق الدورة الأصلي محفوظ أدناه.
+
+---
+
 # Masar
 ## Modern Data Engineering for AI Systems
 
