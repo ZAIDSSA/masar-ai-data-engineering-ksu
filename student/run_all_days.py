@@ -13,7 +13,7 @@ from masar.workspace import completed_bronze_workspace, DATASET_MANIFEST_SHA256
 from masar.kafka_local import stop_kafka
 
 STAGES={1:['lab01_bronze','lab02_scan'],2:['lab03a_staging','lab03b_silver'],3:['lab04a_transactions','lab04b_maintenance'],4:['lab05_streaming','lab06_quality'],5:['lab07_gold_recovery','lab08_serving']}
-IGNORE=shutil.ignore_patterns('.git','.venv','node_modules','dist','outputs','evidence','__pycache__','.pytest_cache','site','.runtime','.openai','target','logs','dbt_packages')
+IGNORE=shutil.ignore_patterns('.git','.venv','node_modules','dist','outputs','evidence','student','__pycache__','.pytest_cache','site','.runtime','.openai','target','logs','dbt_packages')
 OUT=ROOT/'outputs/zaid_all_days'
 PUBLISH=OUT/'publish'
 STATE=OUT/'execution_summary.json'
@@ -29,6 +29,14 @@ def unzip_checked(archive,dest):
             if not path.is_relative_to(dest.resolve()) or '\\' in member.filename:
                 raise ValueError('Unsafe archive member')
         z.extractall(dest)
+
+def copy_project(destination):
+    """Start a new run with code, without importing published run evidence."""
+    shutil.copytree(ROOT,destination,ignore=IGNORE)
+    helpers=destination/'student'
+    helpers.mkdir()
+    for path in (ROOT/'student').glob('*.py'):
+        shutil.copy2(path,helpers/path.name)
 
 def main():
     if not os.environ.get('COLAB_RELEASE_TAG'):
@@ -48,10 +56,9 @@ def main():
             print(f'START DAY {day}: real notebook and engines',flush=True)
             started=time.monotonic()
             source=OUT/f'work/day{day:02}'
-            shutil.copytree(ROOT,source,ignore=IGNORE)
+            copy_project(source)
             if previous:
-                # Restore prior notes without replacing changed user files in the source checkout.
-                shutil.rmtree(source/'student')
+                # Only this run's verified handoff supplies earlier notes and evidence.
                 restored=restore_handoff(source,previous,expected_day=day-1)
             else: restored=None
             notebook=nbformat.read(source/f'day{day:02}/STUDENT.ipynb',as_version=4)
@@ -59,7 +66,10 @@ def main():
                 if cell.cell_type=='code': cell.outputs=[];cell.execution_count=None
             nbpath=PUBLISH/f'day{day:02}/STUDENT.ipynb';nbpath.parent.mkdir(parents=True,exist_ok=True)
             try:
-                NotebookClient(notebook,timeout=1800,kernel_name='masar-zaid',resources={'metadata':{'path':str(source)}},allow_errors=False).execute()
+                def cell_finished(cell,cell_index,execute_reply):
+                    if cell.cell_type=='code' and cell.source.strip():
+                        print(f'CELL DAY {day}: completed notebook cell {cell_index + 1}',flush=True)
+                NotebookClient(notebook,timeout=1800,kernel_name='masar-zaid',resources={'metadata':{'path':str(source)}},allow_errors=False,on_cell_executed=cell_finished).execute()
             finally: nbformat.write(notebook,nbpath)
             cells=[c for c in notebook.cells if c.cell_type=='code' and c.source.strip()]
             assert all(c.execution_count is not None for c in cells),'Unexecuted code cell'
@@ -107,3 +117,4 @@ def main():
     print('ALL FIVE DAYS PASSED',flush=True)
 
 if __name__=='__main__': main()
+

@@ -13,7 +13,22 @@ def complete(root):
     summary=json.loads((out/'execution_summary.json').read_text())
     assert summary['status']=='PASSED' and len(summary['days'])==5
     review=out/'review_publish'
-    if review.exists():raise FileExistsError('Preserve existing reviewed results before packaging again.')
+    if review.exists():
+        record=review/'student/execution_summary.json'
+        archives=[root/'outputs/Masar_Project_Review.zip',root/'outputs/Masar_Project_Complete.zip']
+        if record.is_file() and all(p.is_file() for p in archives):
+            existing=json.loads(record.read_text(encoding='utf-8'))
+            if existing.get('status')=='PASSED' and existing.get('source_revision')==summary['source_revision']:
+                for package in archives:
+                    with zipfile.ZipFile(package) as archive:
+                        assert archive.testzip() is None, 'An existing package is corrupt.'
+                for day in existing['days']:
+                    archive=out/f'handoffs/day{day["day"]:02}_handoff.zip'
+                    inspect_handoff(archive,expected_day=day['day'])
+                    assert hashlib.sha256(archive.read_bytes()).hexdigest()==day['handoff_sha256']
+                print('REUSED VERIFIED PACKAGE: all five handoffs checked.',flush=True)
+                return
+        raise FileExistsError('The earlier package is incomplete or belongs to another run. Preserve it and use Run all for a fresh project.')
     review.mkdir()
     carried={}
     stamp=datetime.now(timezone.utc).isoformat()
@@ -107,7 +122,7 @@ flowchart LR
   Q --> R[Quarantine with reasons]
 ```
 
-الحوسبة في جلسة Google Colab CPU باستخدام Spark، والتخزين النشط Delta محلي داخل الجلسة. تتولى Delta المعاملات والتاريخ، ويعمل dbt على التحويلات والاختبارات، وتفصل Kafka نقل الأحداث عن هوية الحدث. تحفظ أرشيفات الاستكمال على Drive بعد توقف الكتابة؛ تحفظ GitHub الدفاتر المنفذة والتقارير الصغيرة.
+الحوسبة في جلسة Google Colab CPU باستخدام Spark، والتخزين النشط Delta محلي داخل الجلسة. تتولى Delta المعاملات والتاريخ، ويعمل dbt على التحويلات والاختبارات، وتفصل Kafka نقل الأحداث عن هوية الحدث. نسخ الاستكمال محفوظة في جلسة كولاب والحزمة المحلية بعد توقف الكتابة؛ تحفظ GitHub الدفاتر المنفذة والتقارير الصغيرة. لا تُرفع أرشيفات إلى Drive تلقائيًا.
 
 مقارنة البدائل: CSV وحده بسيط لكنه يحتاج إدارة مخصصة للمعاملات والتكرار. مستودع تقليدي مناسب للتقارير لكنه يضيف خدمة منفصلة لحفظ مصادر خام وميزات متنوعة. اختير Mini-Lakehouse لهذا التمرين لربط أثر المصدر وتصحيحات Delta بالتقارير والميزات. [قرارات التصميم](DECISIONS.md) · [افتراضات التكلفة والقياس الفعلي](BENCHMARKS.md).
 
@@ -162,3 +177,4 @@ flowchart LR
     print('REQUIREMENTS PACKAGED: 5 days; 8 labs; 76 native checks.',flush=True)
 
 if __name__=='__main__':complete(sys.argv[1])
+
