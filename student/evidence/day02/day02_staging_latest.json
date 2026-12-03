@@ -3,46 +3,46 @@
     "stg_drivers": {
       "commits": [
         {
-          "path": "mini_lakehouse/staging/day02_16168a5d58e64378be04bc7c63f62ea5/stg_drivers/_delta_log/00000000000000000000.json",
-          "sha256": "5a917644725e6cf9fdb40cda0e93d412c5739b88067be33282ae594889146181"
+          "path": "mini_lakehouse/staging/day02_811c18fab12c4e80a5343aff114ce236/stg_drivers/_delta_log/00000000000000000000.json",
+          "sha256": "8fa38fc5f65e0ccf7b50d3fac800b050c87963f8f282b4692470a2f21e1d7742"
         }
       ],
       "data_files": [
         {
-          "path": "mini_lakehouse/staging/day02_16168a5d58e64378be04bc7c63f62ea5/stg_drivers/part-00000-ebe1e578-4036-4eae-af17-fc33a571523a-c000.snappy.parquet",
-          "sha256": "656b874090a358dc04320777069eb2a67c5bbf9c7db95ce10deed0bf43bf3132"
+          "path": "mini_lakehouse/staging/day02_811c18fab12c4e80a5343aff114ce236/stg_drivers/part-00000-076ae9ff-e555-4548-a3c3-eafaf03f60c3-c000.snappy.parquet",
+          "sha256": "2761be2c5b2b5efe05e3f7b603bf3107e20cf1b01205092f422779995d700b43"
         }
       ]
     },
     "stg_gps": {
       "commits": [
         {
-          "path": "mini_lakehouse/staging/day02_16168a5d58e64378be04bc7c63f62ea5/stg_gps/_delta_log/00000000000000000000.json",
-          "sha256": "89e94a09811ac85b96361ac94f983c199977f2730ac87c03d7b63d8411bcb9c2"
+          "path": "mini_lakehouse/staging/day02_811c18fab12c4e80a5343aff114ce236/stg_gps/_delta_log/00000000000000000000.json",
+          "sha256": "245275799b3fe694cafc0fe21483b47981c701fcb71d588865d62f6571209663"
         }
       ],
       "data_files": [
         {
-          "path": "mini_lakehouse/staging/day02_16168a5d58e64378be04bc7c63f62ea5/stg_gps/part-00000-2c38afd4-be72-4993-bef7-a705acca1391-c000.snappy.parquet",
-          "sha256": "8dff0b4efaf3a4b40cd4b32bd1715f39b2a20cde182761f45084f03f4e85c313"
+          "path": "mini_lakehouse/staging/day02_811c18fab12c4e80a5343aff114ce236/stg_gps/part-00000-638a4ebc-a851-4c5a-a542-ffff01f3680b-c000.snappy.parquet",
+          "sha256": "9cd6bacd1beb145520bbdcebe07e305ae5a7b0debd4071af4e95d05d1a6b42fb"
         }
       ]
     },
     "stg_trips": {
       "commits": [
         {
-          "path": "mini_lakehouse/staging/day02_16168a5d58e64378be04bc7c63f62ea5/stg_trips/_delta_log/00000000000000000000.json",
-          "sha256": "9cd584c90785eb01a952803a436a36c2e312ace33352e519ed6c8a51e3c155c0"
+          "path": "mini_lakehouse/staging/day02_811c18fab12c4e80a5343aff114ce236/stg_trips/_delta_log/00000000000000000000.json",
+          "sha256": "fb695c3954487ae7496ea57d447a7e53caa53fa90e1394d087e9326838face75"
         }
       ],
       "data_files": [
         {
-          "path": "mini_lakehouse/staging/day02_16168a5d58e64378be04bc7c63f62ea5/stg_trips/part-00000-bf74ae62-04b7-4767-b9dc-b706c5e4ad1d-c000.snappy.parquet",
-          "sha256": "23181f7f863baeb7d0a05090c1f66835686780223e2ddc8d9b4c831ee68cfd37"
+          "path": "mini_lakehouse/staging/day02_811c18fab12c4e80a5343aff114ce236/stg_trips/part-00000-32690c9f-59db-4e96-99a5-95b4f0417dbb-c000.snappy.parquet",
+          "sha256": "c8aab6875eeb7022089655c4c20945584a956060e75dbf20ac59c5fbf3faef20"
         },
         {
-          "path": "mini_lakehouse/staging/day02_16168a5d58e64378be04bc7c63f62ea5/stg_trips/part-00001-af45d1e7-a449-4cd7-82b6-9399193e6bc1-c000.snappy.parquet",
-          "sha256": "69f1cb577ca09f5049bd4b3392bc48f690d0ad83a3dc555da848a834ab1592a5"
+          "path": "mini_lakehouse/staging/day02_811c18fab12c4e80a5343aff114ce236/stg_trips/part-00001-e6dd8878-59f8-4134-aeda-07c3378827d9-c000.snappy.parquet",
+          "sha256": "c1d23028fabca38316461624015c1d03ce4108ebc138733271af07a6020a02e6"
         }
       ]
     }
@@ -61,7 +61,7 @@
   },
   "dataset_manifest_sha256": "20a7e45bed2980b9394c10e8532da3b9f40f614366bb2df26a88610253e768e3",
   "engine_executed": true,
-  "run_id": "16168a5d58e64378be04bc7c63f62ea5",
+  "run_id": "811c18fab12c4e80a5343aff114ce236",
   "scope": "DAY02_STAGING_ENGINE",
   "spark_version": "3.5.8",
   "unique_base_trips": 72

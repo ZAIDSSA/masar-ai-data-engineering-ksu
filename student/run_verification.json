@@ -1,0 +1,23 @@
+{
+  "status": "PASSED",
+  "host": "Google Colab hosted runtime",
+  "python": "3.12.13",
+  "source_revision": "41f518e304903e4a4099f0657d56e4df8fdbe8d3",
+  "completed_at_utc": "2026-12-03T16:13:30.288970+00:00",
+  "days": 5,
+  "labs": 8,
+  "code_cells": 34,
+  "native_stage_checks": 76,
+  "workflow_regression_tests": 6,
+  "delta_independent_readback": {
+    "trips": 75,
+    "fare_sar": "1880.60",
+    "corrected_fare_sar": "23.00"
+  },
+  "kafka_independent_readback": {
+    "receipts": 219,
+    "distinct_events": 217,
+    "checkpoint_restart_verified": true
+  },
+  "archive_sha256": "207d596f2b57e406c26762f213e9be9d9ed48ac7cd01ce7c4c7348fe9161e603"
+}

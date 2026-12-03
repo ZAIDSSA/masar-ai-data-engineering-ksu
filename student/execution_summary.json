@@ -1,11 +1,11 @@
 {
   "participant_name": "زايد عبد الرحمن الدوسري",
   "repository_url": "https://github.com/ZAIDSSA/masar-ai-data-engineering-ksu",
-  "source_revision": "158728244de392d27144dfc90bdb51c5dae494b4",
+  "source_revision": "41f518e304903e4a4099f0657d56e4df8fdbe8d3",
   "host": "Google Colab hosted runtime",
   "colab_host_tested": true,
   "python": "3.12.13",
-  "started_at_utc": "2026-12-02T16:08:46.105636+00:00",
+  "started_at_utc": "2026-12-03T15:53:48.008731+00:00",
   "dataset_manifest_sha256": "20a7e45bed2980b9394c10e8532da3b9f40f614366bb2df26a88610253e768e3",
   "status": "PASSED",
   "days": [
@@ -43,9 +43,9 @@
       },
       "restored_previous_day": null,
       "handoff_files": 51,
-      "handoff_sha256": "bee96abcca0e00fb558b40129480272c967c2aabffa4e57c7a7a17e99efdaedf",
-      "elapsed_seconds": 99.88,
-      "engine_handoff_sha256": "6f3efc1d3809c332d799f5dfe9c749ff650087e8cf66c84495476e3c4b0418c4"
+      "handoff_sha256": "d74890344af9da208903c983d17ec3bf1d028ab0b79e76454d2b2bde0bb09f7f",
+      "elapsed_seconds": 101.41,
+      "engine_handoff_sha256": "7405e0288f0eb689712604f2e6bf017a95754ed696d3269207d20fd74d815341"
     },
     {
       "day": 2,
@@ -86,13 +86,13 @@
       "restored_previous_day": {
         "status": "RESTORED_WITHOUT_OVERWRITE",
         "day": 1,
-        "files_created": 51,
-        "workspace": "outputs/day01_bronze_yhpdwdmc"
+        "files_created": 48,
+        "workspace": "outputs/day01_bronze_3w2uirki"
       },
       "handoff_files": 898,
-      "handoff_sha256": "6d8b03cd5ca5208fc9070d66355bac8dd1be7e157232aa7c8697318df111bc3c",
-      "elapsed_seconds": 386.22,
-      "engine_handoff_sha256": "5340bbe0c444621a37a29615d03b3a33ec0b09fcc4383d9998da286e61667796"
+      "handoff_sha256": "9435193e869531b61b7a6f5269cf037a7b7440ef68425286e82e4aca3e512459",
+      "elapsed_seconds": 395.56,
+      "engine_handoff_sha256": "3ce0f4fbed594c07c9a3f0f9c37698223492de45dd3057d42eab144a805b81f0"
     },
     {
       "day": 3,
@@ -130,13 +130,13 @@
       "restored_previous_day": {
         "status": "RESTORED_WITHOUT_OVERWRITE",
         "day": 2,
-        "files_created": 898,
-        "workspace": "outputs/day01_bronze_yhpdwdmc"
+        "files_created": 895,
+        "workspace": "outputs/day01_bronze_3w2uirki"
       },
       "handoff_files": 1071,
-      "handoff_sha256": "1f4fb41bee6d9957e50d1c5803238d284741fbfdbdcbc04788fabcffe79f11f8",
-      "elapsed_seconds": 321.05,
-      "engine_handoff_sha256": "b3b8b9c9e9ce7b49cebf5ecb181e1f918a89a516bf94994833d5a9fc57bc21ac"
+      "handoff_sha256": "07ec50285fb807fde2ec7489065d9f31c7964a489d58d5064a3352728e4fcba2",
+      "elapsed_seconds": 314.09,
+      "engine_handoff_sha256": "5cd1a22cc1e3a1c3d4a7a7dc963d3c76d30085f4b4693c5d2ad22a025c451fc6"
     },
     {
       "day": 4,
@@ -186,13 +186,13 @@
       "restored_previous_day": {
         "status": "RESTORED_WITHOUT_OVERWRITE",
         "day": 3,
-        "files_created": 1071,
-        "workspace": "outputs/day01_bronze_yhpdwdmc"
+        "files_created": 1068,
+        "workspace": "outputs/day01_bronze_3w2uirki"
       },
       "handoff_files": 1383,
-      "handoff_sha256": "0214473f491ea82d0bfdc74a476dbc48eb59843f38379ee546afeca720b53e31",
-      "elapsed_seconds": 167.66,
-      "engine_handoff_sha256": "d6b5e13db812d5b24d82c424001fdc0fe1dd11518ae5bf9a50821d16fae642a6"
+      "handoff_sha256": "55e9cbc9ce3e5041b735e28109dcd5ec03a49ecdc73783eb2db730fcea97f432",
+      "elapsed_seconds": 169.7,
+      "engine_handoff_sha256": "a3777a940673447630f0ef94d72186efbe482fa04ba62ffead6b3404b98a8c76"
     },
     {
       "day": 5,
@@ -248,13 +248,13 @@
       "restored_previous_day": {
         "status": "RESTORED_WITHOUT_OVERWRITE",
         "day": 4,
-        "files_created": 1383,
-        "workspace": "outputs/day01_bronze_yhpdwdmc"
+        "files_created": 1380,
+        "workspace": "outputs/day01_bronze_3w2uirki"
       },
       "handoff_files": 1633,
-      "handoff_sha256": "f70c5d4473594d54b915b989d682dfb6332920d85fc7e8eac3bc6d909a674caa",
-      "elapsed_seconds": 184.05,
-      "engine_handoff_sha256": "0f9d3d2889817fb2223c645a7da13ac9b70641d776af60ab96f0084486cc11f8"
+      "handoff_sha256": "a0ebf4ebdd2b109b1b59b853a606650a45f86e483e0e9c8ad3966e8718393251",
+      "elapsed_seconds": 201.51,
+      "engine_handoff_sha256": "ead04c9fab5acc9f7a51766c143b88c93fe7b37043dd0667fd48ca35af833d83"
     }
   ],
   "assistance": "Outputs produced by actual engines.",
@@ -280,12 +280,12 @@
       "total_fare_sar": "1875.60"
     }
   ],
-  "completed_at_utc": "2026-12-02T16:28:04.956848+00:00",
+  "completed_at_utc": "2026-12-03T16:13:30.288970+00:00",
   "days_completed": 5,
   "labs_completed": 8,
   "all_code_cells_executed": true,
   "packaging": {
-    "completed_at_utc": "2026-12-02T16:41:52.341613+00:00",
+    "completed_at_utc": "2026-12-03T16:13:33.149671+00:00",
     "notes_enriched_from_actual_reports": true,
     "engine_outputs_recomputed": false,
     "handoff_hashes_updated_after_documentation": true

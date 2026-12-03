@@ -204,29 +204,29 @@
     "constraints_copy": {
       "commits": [
         {
-          "path": "sandbox/day03/constraints_6e13075347ea49a2a1f5fac5487b02b2/_delta_log/00000000000000000000.json",
-          "sha256": "14a11a96ff0f48262327dcc69182f5505d2fdfb85cba75cd1085ed5bc8f6a7c4"
+          "path": "sandbox/day03/constraints_541f1eb9993240209144ee2efb7cee6e/_delta_log/00000000000000000000.json",
+          "sha256": "bb853456a8f94cba3f80d953f27eec2141a4e35e307b4f1a6492f84269b9dedf"
         },
         {
-          "path": "sandbox/day03/constraints_6e13075347ea49a2a1f5fac5487b02b2/_delta_log/00000000000000000001.json",
-          "sha256": "29ae66a0e2e63c59105e2eac019736733c9ab3dbb3fb2671fbbf2bc84f0f478b"
+          "path": "sandbox/day03/constraints_541f1eb9993240209144ee2efb7cee6e/_delta_log/00000000000000000001.json",
+          "sha256": "a10c25146881f3f28643e37f099cf98b1748f0ca1290e37947acc986fb086fb2"
         },
         {
-          "path": "sandbox/day03/constraints_6e13075347ea49a2a1f5fac5487b02b2/_delta_log/00000000000000000002.json",
-          "sha256": "3a843358bb53c7ec57d48d2b192ae6fcde8d2547e491c8fd521892f572aa19a3"
+          "path": "sandbox/day03/constraints_541f1eb9993240209144ee2efb7cee6e/_delta_log/00000000000000000002.json",
+          "sha256": "44f30a3ad9e42899aed9dd5540093dab6eec8b37ae61c4a77dbbe44e22deacca"
         }
       ],
       "data_files": [
         {
-          "path": "sandbox/day03/constraints_6e13075347ea49a2a1f5fac5487b02b2/part-00000-2be8be28-07c9-4fca-a11b-1c851f272133-c000.snappy.parquet",
-          "sha256": "3ec3e51505e70e0eb4309caccb5301e87db5ffa1d867c2f1ef42cc8ceeed46f0"
+          "path": "sandbox/day03/constraints_541f1eb9993240209144ee2efb7cee6e/part-00000-a3b41bd6-40ee-4c25-a53f-7aaa153bc22e-c000.snappy.parquet",
+          "sha256": "06efecf60114b92f1894ea73bcfc78c22a8abbfd9f221d1f3d284afe99648647"
         },
         {
-          "path": "sandbox/day03/constraints_6e13075347ea49a2a1f5fac5487b02b2/part-00000-325b400a-adee-4351-bb8d-9115d8c45580-c000.snappy.parquet",
-          "sha256": "1e21a1d1352b3df10d8f6be7a8789e2037aaecdac0e6896142af8117ab3d26fb"
+          "path": "sandbox/day03/constraints_541f1eb9993240209144ee2efb7cee6e/part-00000-cd0ce4fd-9f7d-4a97-bd1b-18e8c90d90d2-c000.snappy.parquet",
+          "sha256": "489aa846906d565aafc9c6dc80b190e6bd06e2ee97cc3e3aeb47e4d3285b509b"
         },
         {
-          "path": "sandbox/day03/constraints_6e13075347ea49a2a1f5fac5487b02b2/part-00001-12b114a3-bc79-47e5-baf4-1e45874a2d71-c000.snappy.parquet",
+          "path": "sandbox/day03/constraints_541f1eb9993240209144ee2efb7cee6e/part-00001-6ce71de3-b362-4245-a43d-c599fca765b8-c000.snappy.parquet",
           "sha256": "5f3a5cf2e896130b7e3b8ea8de26dcf64343d904fe5fa2cdb0321b239ce28661"
         }
       ]
@@ -235,57 +235,57 @@
       "commits": [
         {
           "path": "mini_lakehouse/silver/trips/_delta_log/00000000000000000000.json",
-          "sha256": "4f7635485e3f0237eaa3517b2de042816a85959a4c298b3a71375b08d6917d59"
+          "sha256": "7436f3dbc1f7dc9ba5b6d488bf549e82f7aa154cfc5c5e1df9a97fa6211a5b4a"
         },
         {
           "path": "mini_lakehouse/silver/trips/_delta_log/00000000000000000001.json",
-          "sha256": "2abcd71fd8ad84ca44f6e7b8e731de33dad051393429339ac8d4263b0e395fa7"
+          "sha256": "24df768d2435af4d1b91dfca0d5974cb9bcec7db52bf4af4e949fb981bfe5757"
         },
         {
           "path": "mini_lakehouse/silver/trips/_delta_log/00000000000000000002.json",
-          "sha256": "94f426245732289d7ce96a326a7192805e4d2b9a56b2044feff7a374553a4d21"
+          "sha256": "a82cbe712584a0c7198ddb6f8ed262c6e2835484b9c5e13bcce2face0e2157c9"
         },
         {
           "path": "mini_lakehouse/silver/trips/_delta_log/00000000000000000003.json",
-          "sha256": "d1c796cceb0ca4ad2bf9215996fff8fdd2254b3084ed0a96aa45d48419162e10"
+          "sha256": "397268d7393bcb69983780fda6d6dfc875c26c8682df4cb8573f0def1c648c6f"
         },
         {
           "path": "mini_lakehouse/silver/trips/_delta_log/00000000000000000004.json",
-          "sha256": "f2e6d23ad23f6c71148ea3b88e1c26ddb049b00381cf098cdffb5a78992395cf"
+          "sha256": "4647aaa9c857e8c629af65f214d787b4258249cdb6559758d1661efb0d8a7166"
         }
       ],
       "data_files": [
         {
-          "path": "mini_lakehouse/silver/trips/part-00000-2476be43-0bed-4fe3-831d-968789733ff9-c000.snappy.parquet",
-          "sha256": "1e21a1d1352b3df10d8f6be7a8789e2037aaecdac0e6896142af8117ab3d26fb"
+          "path": "mini_lakehouse/silver/trips/part-00000-0905f32d-401d-4209-a245-a5b7a1250ab1-c000.snappy.parquet",
+          "sha256": "a55eb76a639896a5f5ec8683373bdb4ede94ebba260be208823dd667e0ea705b"
         },
         {
-          "path": "mini_lakehouse/silver/trips/part-00000-2569d18e-084d-42ab-8881-90b004335644-c000.snappy.parquet",
+          "path": "mini_lakehouse/silver/trips/part-00000-102e4290-2bbf-46d3-922a-bf0d86a5753b-c000.snappy.parquet",
           "sha256": "5f3a5cf2e896130b7e3b8ea8de26dcf64343d904fe5fa2cdb0321b239ce28661"
         },
         {
-          "path": "mini_lakehouse/silver/trips/part-00000-27051a94-a8c4-4944-897d-5076dc2a85c1-c000.snappy.parquet",
-          "sha256": "1a4119477f5298af2ac13f5808abc5cb76c60f8036f5d83a542b5342d440b639"
+          "path": "mini_lakehouse/silver/trips/part-00000-1204465d-0c7f-45b3-9820-74c27685ed8a-c000.snappy.parquet",
+          "sha256": "06efecf60114b92f1894ea73bcfc78c22a8abbfd9f221d1f3d284afe99648647"
         },
         {
-          "path": "mini_lakehouse/silver/trips/part-00000-76797154-1cb8-4fad-8d2f-d68d3df47257-c000.snappy.parquet",
+          "path": "mini_lakehouse/silver/trips/part-00000-5ee0283e-930c-41cb-b705-43542057e1bd-c000.snappy.parquet",
+          "sha256": "17e7e5f5ae2e655d28ca168be77d19141c35bbee66fc82bff5f2457227bbeafa"
+        },
+        {
+          "path": "mini_lakehouse/silver/trips/part-00000-798626dd-4515-46d3-ae08-bc581de4768d-c000.snappy.parquet",
+          "sha256": "17e7e5f5ae2e655d28ca168be77d19141c35bbee66fc82bff5f2457227bbeafa"
+        },
+        {
+          "path": "mini_lakehouse/silver/trips/part-00000-7cb4cd83-3e9a-4292-9475-30516fe6ec09-c000.snappy.parquet",
           "sha256": "5f3a5cf2e896130b7e3b8ea8de26dcf64343d904fe5fa2cdb0321b239ce28661"
         },
         {
-          "path": "mini_lakehouse/silver/trips/part-00000-9505b6cf-9434-4d86-9df1-31e502c18f85-c000.snappy.parquet",
-          "sha256": "0dfe60c3c880adaae52d2f113e98e68be4cd1a96617038fbda64bc7850d6aa04"
-        },
-        {
-          "path": "mini_lakehouse/silver/trips/part-00000-955bd501-7c1b-4764-af03-e3e9d8a8794b-c000.snappy.parquet",
+          "path": "mini_lakehouse/silver/trips/part-00000-a4a43644-8eb8-416b-90d0-1af5d7e46e90-c000.snappy.parquet",
           "sha256": "5f3a5cf2e896130b7e3b8ea8de26dcf64343d904fe5fa2cdb0321b239ce28661"
         },
         {
-          "path": "mini_lakehouse/silver/trips/part-00000-aa230958-2458-40a0-b454-2d022a9e4a9c-c000.snappy.parquet",
-          "sha256": "40d5ead2ea70f8ce42ce69bc9b1726fa87f0e274006803f19254e0ee5efd5cea"
-        },
-        {
-          "path": "mini_lakehouse/silver/trips/part-00000-f445d2fc-7a11-4b1e-b8ad-cad6b70bb98c-c000.snappy.parquet",
-          "sha256": "1a4119477f5298af2ac13f5808abc5cb76c60f8036f5d83a542b5342d440b639"
+          "path": "mini_lakehouse/silver/trips/part-00000-e258cab1-0b58-4dad-a54e-89e1debc8637-c000.snappy.parquet",
+          "sha256": "7032847356f661a33e7cfcf62f904ff68ba351ce144bbf48f8c71045068739a8"
         }
       ]
     }
@@ -518,7 +518,7 @@
       "notebook": null,
       "operation": "MERGE",
       "operationMetrics": {
-        "executionTimeMs": "4103",
+        "executionTimeMs": "5526",
         "materializeSourceTimeMs": "2",
         "numOutputRows": "75",
         "numSourceRows": "75",
@@ -538,8 +538,8 @@
         "numTargetRowsNotMatchedBySourceDeleted": "0",
         "numTargetRowsNotMatchedBySourceUpdated": "0",
         "numTargetRowsUpdated": "0",
-        "rewriteTimeMs": "2153",
-        "scanTimeMs": "1939"
+        "rewriteTimeMs": "3312",
+        "scanTimeMs": "2200"
       },
       "operationParameters": {
         "matchedPredicates": "[{\"predicate\":\"(source_revision#1000 > source_revision#8535)\",\"actionType\":\"update\"}]",
@@ -548,7 +548,7 @@
         "predicate": "[\"(trip_id#8524 = trip_id#989)\"]"
       },
       "readVersion": 3,
-      "timestamp": "2026-12-02 16:18:20.885000",
+      "timestamp": "2026-12-03 16:03:39.764000",
       "userId": null,
       "userMetadata": null,
       "userName": null,
@@ -563,8 +563,8 @@
       "notebook": null,
       "operation": "MERGE",
       "operationMetrics": {
-        "executionTimeMs": "2838",
-        "materializeSourceTimeMs": "644",
+        "executionTimeMs": "3749",
+        "materializeSourceTimeMs": "547",
         "numOutputRows": "72",
         "numSourceRows": "1",
         "numTargetBytesAdded": "12263",
@@ -583,8 +583,8 @@
         "numTargetRowsNotMatchedBySourceDeleted": "0",
         "numTargetRowsNotMatchedBySourceUpdated": "0",
         "numTargetRowsUpdated": "0",
-        "rewriteTimeMs": "1175",
-        "scanTimeMs": "1011"
+        "rewriteTimeMs": "2092",
+        "scanTimeMs": "1103"
       },
       "operationParameters": {
         "matchedPredicates": "[{\"predicate\":\"(source_revision#1439 > source_revision#6050)\",\"actionType\":\"update\"}]",
@@ -593,7 +593,7 @@
         "predicate": "[\"(trip_id#6039 = trip_id#1406)\"]"
       },
       "readVersion": 2,
-      "timestamp": "2026-12-02 16:18:05.951000",
+      "timestamp": "2026-12-03 16:03:23.671000",
       "userId": null,
       "userMetadata": null,
       "userName": null,
@@ -608,8 +608,8 @@
       "notebook": null,
       "operation": "MERGE",
       "operationMetrics": {
-        "executionTimeMs": "3464",
-        "materializeSourceTimeMs": "661",
+        "executionTimeMs": "3607",
+        "materializeSourceTimeMs": "621",
         "numOutputRows": "72",
         "numSourceRows": "1",
         "numTargetBytesAdded": "12263",
@@ -628,8 +628,8 @@
         "numTargetRowsNotMatchedBySourceDeleted": "0",
         "numTargetRowsNotMatchedBySourceUpdated": "0",
         "numTargetRowsUpdated": "1",
-        "rewriteTimeMs": "1458",
-        "scanTimeMs": "1329"
+        "rewriteTimeMs": "1620",
+        "scanTimeMs": "1345"
       },
       "operationParameters": {
         "matchedPredicates": "[{\"predicate\":\"(source_revision#1439 > source_revision#3410)\",\"actionType\":\"update\"}]",
@@ -638,7 +638,7 @@
         "predicate": "[\"(trip_id#3399 = trip_id#1406)\"]"
       },
       "readVersion": 1,
-      "timestamp": "2026-12-02 16:17:51.838000",
+      "timestamp": "2026-12-03 16:03:07.610000",
       "userId": null,
       "userMetadata": null,
       "userName": null,
@@ -653,7 +653,7 @@
       "notebook": null,
       "operation": "MERGE",
       "operationMetrics": {
-        "executionTimeMs": "1748",
+        "executionTimeMs": "1561",
         "materializeSourceTimeMs": "2",
         "numOutputRows": "3",
         "numSourceRows": "75",
@@ -673,7 +673,7 @@
         "numTargetRowsNotMatchedBySourceDeleted": "0",
         "numTargetRowsNotMatchedBySourceUpdated": "0",
         "numTargetRowsUpdated": "0",
-        "rewriteTimeMs": "1737",
+        "rewriteTimeMs": "1554",
         "scanTimeMs": "0"
       },
       "operationParameters": {
@@ -683,7 +683,7 @@
         "predicate": "[\"(trip_id#19891 = trip_id#17065)\"]"
       },
       "readVersion": 0,
-      "timestamp": "2026-12-02 16:16:52.582000",
+      "timestamp": "2026-12-03 16:02:05.410000",
       "userId": null,
       "userMetadata": null,
       "userName": null,
@@ -707,7 +707,7 @@
         "partitionBy": "[]"
       },
       "readVersion": null,
-      "timestamp": "2026-12-02 16:16:52.581000",
+      "timestamp": "2026-12-03 16:02:05.409000",
       "userId": null,
       "userMetadata": null,
       "userName": null,
@@ -721,7 +721,7 @@
     "cloud deployment"
   ],
   "past_version_read": 1,
-  "run_id": "83ef6ededfec49b9849ca9cac7923b17",
+  "run_id": "cb2af09296814fbbadfb0acbb3e21ef4",
   "scope": "DAY03_TRANSACTIONS_ENGINE",
   "spark_version": "3.5.8"
 }

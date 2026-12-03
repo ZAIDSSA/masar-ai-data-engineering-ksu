@@ -1,59 +1,59 @@
 {
   "approved_business_digest": "1321d375742d806a1f0fef82be9e2862af04f5d18f3a976792a6b1d9aa1b4383",
-  "approved_table": "mini_lakehouse/silver/validated_day04/5120e7e4b7764893813ae1d796d73c8a",
+  "approved_table": "mini_lakehouse/silver/validated_day04/38638ffc56964a5baf304ef60f128e1b",
   "artifacts": {
     "approved": {
       "commits": [
         {
-          "path": "mini_lakehouse/silver/validated_day04/5120e7e4b7764893813ae1d796d73c8a/_delta_log/00000000000000000000.json",
-          "sha256": "59663030d055f482879becb332085517b251d30d97ec55f8fef4ee6db91abb9d"
+          "path": "mini_lakehouse/silver/validated_day04/38638ffc56964a5baf304ef60f128e1b/_delta_log/00000000000000000000.json",
+          "sha256": "e4ff984184e745c03500f283764f11eaee9cc2237aed7fa705dcc741fcec9cfb"
         }
       ],
       "data_files": [
         {
-          "path": "mini_lakehouse/silver/validated_day04/5120e7e4b7764893813ae1d796d73c8a/part-00000-8168182a-e4fe-424f-8ead-e16186f63f45-c000.snappy.parquet",
-          "sha256": "f32c2e1ceb61c9f8f969be9794e7921be93a34fb6b657755e547f327ec7e974f"
+          "path": "mini_lakehouse/silver/validated_day04/38638ffc56964a5baf304ef60f128e1b/part-00000-9bb2f7d5-83a3-4c82-8d2d-8159781886ea-c000.snappy.parquet",
+          "sha256": "29d6b82c457555999dd2b4570fd69700886420e99114ae9981bc669e940d2c35"
         }
       ]
     },
     "candidate": {
       "commits": [
         {
-          "path": "mini_lakehouse/staging/day04_quality/5120e7e4b7764893813ae1d796d73c8a/_delta_log/00000000000000000000.json",
-          "sha256": "1632249b6fa1258eb1e305a2e7b1b4c4447c9f87e73f474c6a8193ce3a3729e0"
+          "path": "mini_lakehouse/staging/day04_quality/38638ffc56964a5baf304ef60f128e1b/_delta_log/00000000000000000000.json",
+          "sha256": "938318acbea81632d464ab3fbb5ac9e5e01e6875a6bd40caa59a08a6f01e2594"
         }
       ],
       "data_files": [
         {
-          "path": "mini_lakehouse/staging/day04_quality/5120e7e4b7764893813ae1d796d73c8a/part-00000-7a86027e-065b-4b89-b02a-24e51a6913f3-c000.snappy.parquet",
-          "sha256": "f32c2e1ceb61c9f8f969be9794e7921be93a34fb6b657755e547f327ec7e974f"
+          "path": "mini_lakehouse/staging/day04_quality/38638ffc56964a5baf304ef60f128e1b/part-00000-9401ca85-6ab2-4191-8663-ab2d195f40e4-c000.snappy.parquet",
+          "sha256": "29d6b82c457555999dd2b4570fd69700886420e99114ae9981bc669e940d2c35"
         },
         {
-          "path": "mini_lakehouse/staging/day04_quality/5120e7e4b7764893813ae1d796d73c8a/part-00001-049035c5-32d6-4243-8068-5b1f966caedd-c000.snappy.parquet",
-          "sha256": "05ee613cb0bf1e4ee5d362353c16f2c4d137aaa84f3cde813fc6badafe5843c7"
+          "path": "mini_lakehouse/staging/day04_quality/38638ffc56964a5baf304ef60f128e1b/part-00001-2d002173-e1e7-404a-bbf1-a56a28e2380c-c000.snappy.parquet",
+          "sha256": "a7159ebaef2fc0db39996d2871281e23c0db5effbb52fdbd9ad44980783d0479"
         }
       ]
     },
     "quarantine": {
       "commits": [
         {
-          "path": "mini_lakehouse/quarantine/day04/5120e7e4b7764893813ae1d796d73c8a/_delta_log/00000000000000000000.json",
-          "sha256": "07acbe7c76c43cb9690d93ee2f1a083fbf7ff2904596ac9e5bc2273496de734d"
+          "path": "mini_lakehouse/quarantine/day04/38638ffc56964a5baf304ef60f128e1b/_delta_log/00000000000000000000.json",
+          "sha256": "539256167e0bce3fc31f90cd771400e3355489af7558376d6c6cdab758b41b32"
         }
       ],
       "data_files": [
         {
-          "path": "mini_lakehouse/quarantine/day04/5120e7e4b7764893813ae1d796d73c8a/part-00000-a08cb62a-b942-4726-afe3-8a12a619384e-c000.snappy.parquet",
-          "sha256": "348adb7481bc17de1f449c56a08e45af23634e17cc5c3cb768a20532fa05f23f"
+          "path": "mini_lakehouse/quarantine/day04/38638ffc56964a5baf304ef60f128e1b/part-00000-07143703-344c-4142-bbad-056c6097fa8f-c000.snappy.parquet",
+          "sha256": "fe1353b2f808e4a043ef98a51e687acd85a9dd4efd528cda2c515ee02ac88217"
         },
         {
-          "path": "mini_lakehouse/quarantine/day04/5120e7e4b7764893813ae1d796d73c8a/part-00001-84dd661a-5838-4e07-bbae-39e8875d6113-c000.snappy.parquet",
-          "sha256": "7ea07d8eb16976420dded1a840c5e04cc75052d92eecf3f96c174e57aa16646c"
+          "path": "mini_lakehouse/quarantine/day04/38638ffc56964a5baf304ef60f128e1b/part-00001-4e55d720-de10-4e20-b5a9-9331901b8ad1-c000.snappy.parquet",
+          "sha256": "c0a6e7ecb2bb2cac2737d3083645434d69c0023b5ced07bbcfd426fca95afaa9"
         }
       ]
     }
   },
-  "candidate_table": "mini_lakehouse/staging/day04_quality/5120e7e4b7764893813ae1d796d73c8a",
+  "candidate_table": "mini_lakehouse/staging/day04_quality/38638ffc56964a5baf304ef60f128e1b",
   "checks": {
     "approved_readback_same_business_contents": true,
     "data_docs_exist_for_all_three_cases": true,
@@ -92,7 +92,7 @@
         "gx/uncommitted/data_docs/local_site/index.html"
       ],
       "data_docs_sha256": [
-        "a4d4e3040e75ecaff1b6fb156341526bc684568810ffe943d473a41c22647b60"
+        "cf62599e456ca86768f25580086774f85168de044ecaa156e868dd0203d0d567"
       ],
       "gx_executed": true,
       "gx_version": "1.7.0",
@@ -107,7 +107,7 @@
         "gx/uncommitted/data_docs/local_site/index.html"
       ],
       "data_docs_sha256": [
-        "9c8cac9168319e0c77b5f90e783cb6db090405d893537bc3937a02eebaf4dcf7"
+        "e5c9987c6dca716c601090de014fde30d4f27445936ae3aacdd0936a97eda152"
       ],
       "gx_executed": true,
       "gx_version": "1.7.0",
@@ -122,7 +122,7 @@
         "gx/uncommitted/data_docs/local_site/index.html"
       ],
       "data_docs_sha256": [
-        "df93cf1c30bfa23b83ae52990362c99b8265dcce320ffb869cfaa93b76e69b78"
+        "db406e65ab4c78f236603dc845cb2442b06470d711da89a8912e3846bbb29f24"
       ],
       "gx_executed": true,
       "gx_version": "1.7.0",
@@ -137,9 +137,9 @@
     "permissions enforcement",
     "legal compliance certification"
   ],
-  "quarantine_table": "mini_lakehouse/quarantine/day04/5120e7e4b7764893813ae1d796d73c8a",
-  "reports": "reports/day04_quality/5120e7e4b7764893813ae1d796d73c8a",
-  "run_id": "5120e7e4b7764893813ae1d796d73c8a",
+  "quarantine_table": "mini_lakehouse/quarantine/day04/38638ffc56964a5baf304ef60f128e1b",
+  "reports": "reports/day04_quality/38638ffc56964a5baf304ef60f128e1b",
+  "run_id": "38638ffc56964a5baf304ef60f128e1b",
   "scenario_freshness": {
     "as_of": "2026-06-04T03:04:00Z",
     "delivery": {

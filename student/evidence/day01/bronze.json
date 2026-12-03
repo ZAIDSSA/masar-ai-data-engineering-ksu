@@ -4,13 +4,13 @@
       "commits": [
         {
           "path": "mini_lakehouse/bronze/drivers/_delta_log/00000000000000000000.json",
-          "sha256": "2a0fd3c3a0fedce9d54fbde8b7cd87177dd8f851c02f3a3bcc3f70edc67d973e"
+          "sha256": "0e50327768750aa535d357195489b53a67ddd8677e2a177b254a745319b3edad"
         }
       ],
       "data_files": [
         {
-          "path": "mini_lakehouse/bronze/drivers/part-00000-7a655e75-f9fb-4f8c-bc92-3f761e7bb6c9-c000.snappy.parquet",
-          "sha256": "2982ece75dbc8a5a20eae7d8a5ce912d44604581121d7f147cb4cef93b5da4bd"
+          "path": "mini_lakehouse/bronze/drivers/part-00000-8179d262-fc31-47f9-a6dd-402a1983eb3e-c000.snappy.parquet",
+          "sha256": "c00f6b5403693d39092a8f67bbcef7441a745931202df5551b9ea4a4567ad1b4"
         }
       ]
     },
@@ -18,13 +18,13 @@
       "commits": [
         {
           "path": "mini_lakehouse/bronze/gps_events/_delta_log/00000000000000000000.json",
-          "sha256": "ffdc9c0fa8dd9ff2a40998fecdd05445af76b9a5557fe605524405606732b383"
+          "sha256": "cc9b0569a35f59c24b3db13fc64125d52886a8853cc7ff65b8d6df58aac0c53a"
         }
       ],
       "data_files": [
         {
-          "path": "mini_lakehouse/bronze/gps_events/part-00000-b7b92714-daef-46fe-ab57-031b5f28fe4d-c000.snappy.parquet",
-          "sha256": "485e934720c76f58c38c162d034a5ac707746d75699d066f7f106b5681ec30c4"
+          "path": "mini_lakehouse/bronze/gps_events/part-00000-c2e98ace-2112-449f-8bc9-8c1b725e10e6-c000.snappy.parquet",
+          "sha256": "2f9803a9b9267853d7a16521810e35c24b06994b942729aacf1c336e783d2e20"
         }
       ]
     },
@@ -32,21 +32,21 @@
       "commits": [
         {
           "path": "mini_lakehouse/bronze/trips/_delta_log/00000000000000000000.json",
-          "sha256": "4f903377c6067537e355400f9a5d409d1e5f9a7ac327a65c3cafcb9bf9647301"
+          "sha256": "cd17a5cc378a7fb6d2e1d12f0d2c6a635cfc68ee494c82d4c1db652b6de88ced"
         },
         {
           "path": "mini_lakehouse/bronze/trips/_delta_log/00000000000000000001.json",
-          "sha256": "1106b99b2f32af21ffb204f194c339644ed0bdff1cb5d19c9e054520cf2a89dd"
+          "sha256": "4b118ff39cdabd191d48b911b3c919ddcac1519f2f87a172fe0a08cdbbaedd46"
         }
       ],
       "data_files": [
         {
-          "path": "mini_lakehouse/bronze/trips/part-00000-873ab273-a26c-4ee3-8d46-a042f7911e74-c000.snappy.parquet",
-          "sha256": "a06d8284464b95c6a06550b1b344aaa0fafbd0db4bdf0feeaf30906a864965df"
+          "path": "mini_lakehouse/bronze/trips/part-00000-b41fed57-3dc2-4053-9687-a0519856fd7b-c000.snappy.parquet",
+          "sha256": "671d20238b483adacbcb212aeecaf204351446a476867f96c18d26b2cebb6243"
         },
         {
-          "path": "mini_lakehouse/bronze/trips/part-00000-c3d2ddb5-8d92-45a4-8531-c9d1974727ee-c000.snappy.parquet",
-          "sha256": "d4ac4c008a57dd381af5db354635b12b92d4989a39d2db860e1623adddc53898"
+          "path": "mini_lakehouse/bronze/trips/part-00000-ce7fd7d4-94b6-462b-84de-b4b3c6a5b001-c000.snappy.parquet",
+          "sha256": "c6e559c07b7502cc606e2330a864197733ab67fbaafb4a4a0cfe9afaa0118f69"
         }
       ]
     }

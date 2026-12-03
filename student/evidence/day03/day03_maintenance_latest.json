@@ -3,86 +3,86 @@
     "compact_copy": {
       "commits": [
         {
-          "path": "sandbox/day03/compact_2a28e2497ee54d87a26ccb3b6b68c416/_delta_log/00000000000000000000.json",
-          "sha256": "a819a0be04a192616d52f03d71cc19dacf0fa898b819283ff74aab0930e362f0"
+          "path": "sandbox/day03/compact_faa427399b4f43948f75bf15f342379a/_delta_log/00000000000000000000.json",
+          "sha256": "8e43e244cb40ef88be9a013d45ac5a720c15c00149c44cdcc7ad56cdce548aba"
         },
         {
-          "path": "sandbox/day03/compact_2a28e2497ee54d87a26ccb3b6b68c416/_delta_log/00000000000000000001.json",
-          "sha256": "50ca1ecbab31169719003cd9e270f3d1696533ffd3c777d629cdaf0845f9b7ec"
+          "path": "sandbox/day03/compact_faa427399b4f43948f75bf15f342379a/_delta_log/00000000000000000001.json",
+          "sha256": "d9e7317c8ac563a279fe5bf3d2f00a4cddd0ea02b3917d4b73222abe16f61720"
         }
       ],
       "data_files": [
         {
-          "path": "sandbox/day03/compact_2a28e2497ee54d87a26ccb3b6b68c416/part-00000-38c85513-0cad-43b2-b14c-c0eaafbc5e1c-c000.snappy.parquet",
-          "sha256": "125bf3893fc6cb04bdeca91fa6010da080bf5cdb1483e98bf0020297305c1720"
+          "path": "sandbox/day03/compact_faa427399b4f43948f75bf15f342379a/part-00000-0c871eee-ac87-418e-9321-5d2f2051d7fe-c000.snappy.parquet",
+          "sha256": "91523c999f530836e897603eed203e8cab7fda4be618457ef23ec8da861208ac"
         },
         {
-          "path": "sandbox/day03/compact_2a28e2497ee54d87a26ccb3b6b68c416/part-00000-a3f1249d-7a37-4526-978c-2c99eef24d37-c000.snappy.parquet",
-          "sha256": "e61a70995da98663ed93389d6d0ce640ed4f56acf3751984bbc9c6bcf0dbb828"
+          "path": "sandbox/day03/compact_faa427399b4f43948f75bf15f342379a/part-00000-e4e6a56c-09c8-4b17-ab79-ce63faf4d065-c000.snappy.parquet",
+          "sha256": "53e98a435b768b674004d763afadf0dab5f0a011284158307047f216df906f20"
         },
         {
-          "path": "sandbox/day03/compact_2a28e2497ee54d87a26ccb3b6b68c416/part-00001-7540960e-b2c7-4252-ba60-6858976c7c83-c000.snappy.parquet",
-          "sha256": "6c74aa0cb8960fe4fc82f9a19e9b12f253bf3c9a079c6d40bfc1a4d1f1d56590"
+          "path": "sandbox/day03/compact_faa427399b4f43948f75bf15f342379a/part-00001-fbf69b6f-ea0c-47e1-857a-954b0328b2f2-c000.snappy.parquet",
+          "sha256": "6b4624ccf9ebf2890d80a63261f3a5f92d428efa21c033f1d39f93f3911d9d71"
         },
         {
-          "path": "sandbox/day03/compact_2a28e2497ee54d87a26ccb3b6b68c416/part-00002-37aa414f-f4a0-4334-9205-a5256de3be94-c000.snappy.parquet",
-          "sha256": "f728d6f92185b7ad5cfca5a6c56ffb072722d6e158c15904f0d2a0df7f1b5c6b"
+          "path": "sandbox/day03/compact_faa427399b4f43948f75bf15f342379a/part-00002-5a7e20d6-f798-4acd-806f-a2df1a1ec88f-c000.snappy.parquet",
+          "sha256": "8a3c919b6e9b66e581f07219216e1413a53210c2eb7260e29dc46d72e8b60705"
         },
         {
-          "path": "sandbox/day03/compact_2a28e2497ee54d87a26ccb3b6b68c416/part-00003-155e7879-07d8-4e3a-8017-e95151b45450-c000.snappy.parquet",
-          "sha256": "d6f42272b72ccfa2f4f5220eb460c9683a30d59cdd93ccc89f2d8cb2d0a5a0d6"
+          "path": "sandbox/day03/compact_faa427399b4f43948f75bf15f342379a/part-00003-38ce119d-bfa8-4cc4-a71d-2a8e5051f81d-c000.snappy.parquet",
+          "sha256": "4c8ddefcb699011e40cd0f89486afde070ddf6a02d1270a6d3a5497ad358f33b"
         }
       ]
     },
     "recovery_copy": {
       "commits": [
         {
-          "path": "sandbox/day03/recovery_0d3baf9f398644258629eab37c6a4c0f/_delta_log/00000000000000000000.json",
-          "sha256": "cbb1c17e5bf0a59e04f84425ad747fc084e56109230e9492010d5480b0e25948"
+          "path": "sandbox/day03/recovery_b57797098c734fd39a5fb758437e6f1c/_delta_log/00000000000000000000.json",
+          "sha256": "06af7bcd386cf301e27802194a3558205a4431296acb525e63b2f2bd46bf1855"
         },
         {
-          "path": "sandbox/day03/recovery_0d3baf9f398644258629eab37c6a4c0f/_delta_log/00000000000000000001.json",
-          "sha256": "acc2ca13845d5e485dbe2c085b96d1d41d73bf50125697069967141fbf4043f1"
+          "path": "sandbox/day03/recovery_b57797098c734fd39a5fb758437e6f1c/_delta_log/00000000000000000001.json",
+          "sha256": "1cf698aa45e2d8ed016835259e2d31525817a78018f190c5aaeceec06516ebfe"
         },
         {
-          "path": "sandbox/day03/recovery_0d3baf9f398644258629eab37c6a4c0f/_delta_log/00000000000000000002.json",
-          "sha256": "4d73c7ea66e0da48495c2d8dcb841a9dc772eefbeaba27478f24f76793d36fe6"
+          "path": "sandbox/day03/recovery_b57797098c734fd39a5fb758437e6f1c/_delta_log/00000000000000000002.json",
+          "sha256": "8433269fb65b791b9dca2caac241c0f95f1be42ad68e296d47a9472e5282d4b9"
         }
       ],
       "data_files": [
         {
-          "path": "sandbox/day03/recovery_0d3baf9f398644258629eab37c6a4c0f/_delta_log/00000000000000000002.checkpoint.parquet",
-          "sha256": "a1e13426dbce1fef5a8854d9e4a8b5c7e11926d434651a621e141cfaa34c3bac"
+          "path": "sandbox/day03/recovery_b57797098c734fd39a5fb758437e6f1c/_delta_log/00000000000000000002.checkpoint.parquet",
+          "sha256": "b1244422dc5d00ac6c14f8273c71f4bdf05eb7b4d3341b23ffba828312eb6cd5"
         },
         {
-          "path": "sandbox/day03/recovery_0d3baf9f398644258629eab37c6a4c0f/part-00000-17cfafe6-ccf6-4956-9c39-fa32874745c4-c000.snappy.parquet",
-          "sha256": "edc15a8ed35bef9f0bc6d294236bae0f1c52c786e5e04d1a19411fcf232dc986"
+          "path": "sandbox/day03/recovery_b57797098c734fd39a5fb758437e6f1c/part-00000-5b74d33a-d00f-43bb-8a13-3b6161b49bf3-c000.snappy.parquet",
+          "sha256": "e52ecd953d00012acfb7469da45981daf52daf1342c718c46b873014e41d1697"
         },
         {
-          "path": "sandbox/day03/recovery_0d3baf9f398644258629eab37c6a4c0f/part-00000-6cf7e5bf-bf31-4d0e-8bd3-60d50a1ae5c9-c000.snappy.parquet",
-          "sha256": "1e21a1d1352b3df10d8f6be7a8789e2037aaecdac0e6896142af8117ab3d26fb"
+          "path": "sandbox/day03/recovery_b57797098c734fd39a5fb758437e6f1c/part-00000-bd8f41c6-3e87-44f3-9308-c8e5c18ff0c7-c000.snappy.parquet",
+          "sha256": "06efecf60114b92f1894ea73bcfc78c22a8abbfd9f221d1f3d284afe99648647"
         }
       ]
     },
     "schema_copy": {
       "commits": [
         {
-          "path": "sandbox/day03/schema_122f2dc8e1044c13906f0cc77775d64d/_delta_log/00000000000000000000.json",
-          "sha256": "1f9af73952b7adb17764eafa81e981d7ec1e2213fa516eb515830da56d94e6c4"
+          "path": "sandbox/day03/schema_f5289bd97efc4a269ad756439b86c52e/_delta_log/00000000000000000000.json",
+          "sha256": "d5862f604d12201536b92384ebf02d1c19c100a83e2bd587dd6412722656167e"
         },
         {
-          "path": "sandbox/day03/schema_122f2dc8e1044c13906f0cc77775d64d/_delta_log/00000000000000000001.json",
-          "sha256": "cc10c64292bb289b00daaf70811033032a63514acadf9fc61706c7a273554a12"
+          "path": "sandbox/day03/schema_f5289bd97efc4a269ad756439b86c52e/_delta_log/00000000000000000001.json",
+          "sha256": "8225f9923313cff168b4878781f789f4dddfe80489268ee991d8239854dbc4f1"
         }
       ],
       "data_files": [
         {
-          "path": "sandbox/day03/schema_122f2dc8e1044c13906f0cc77775d64d/part-00000-8c260f82-8654-45f9-a47d-d1f03dae251d-c000.snappy.parquet",
-          "sha256": "f03bcb561924ce9f3a993358fbf48735f60c59a2e52dc37d5d28442f1773414c"
+          "path": "sandbox/day03/schema_f5289bd97efc4a269ad756439b86c52e/part-00000-0fab7e2f-6155-4e3e-a69c-04be0294f5e7-c000.snappy.parquet",
+          "sha256": "9ac783c25e5bb74d722fd733278c1a2fc4c36a740f7a8a8b370f822ec75149f8"
         },
         {
-          "path": "sandbox/day03/schema_122f2dc8e1044c13906f0cc77775d64d/part-00000-b8cf6fa4-e27b-4f5f-8727-d8aced3795bf-c000.snappy.parquet",
-          "sha256": "0d6b43b6e32495ff9fae0c9efa6b801adaba2af1c84e3f7a39f5f81142466e28"
+          "path": "sandbox/day03/schema_f5289bd97efc4a269ad756439b86c52e/part-00000-aa5235cd-794a-4126-93b6-d5b29397c476-c000.snappy.parquet",
+          "sha256": "eaf4320aa8f0abb11caf97a47bbce4d281d1d6f2f35f93856756559d17b33944"
         }
       ]
     }
@@ -144,14 +144,14 @@
           "numTableColumnsWithStats": 15,
           "partitionsOptimized": 1,
           "preserveInsertionOrder": false,
-          "startTimeMs": 1796228359831,
+          "startTimeMs": 1796313877302,
           "totalClusterParallelism": 2,
           "totalConsideredFiles": 4,
           "totalFilesSkipped": 0,
           "totalScheduledTasks": 0,
           "zOrderStats": null
         },
-        "path": "file:/content/masar-zaid-e9195f51/outputs/zaid_all_days/work/day03/outputs/day01_bronze_yhpdwdmc/sandbox/day03/compact_2a28e2497ee54d87a26ccb3b6b68c416"
+        "path": "file:/content/masar-zaid-bf7fe577/outputs/zaid_all_days/work/day03/outputs/day01_bronze_3w2uirki/sandbox/day03/compact_faa427399b4f43948f75bf15f342379a"
       }
     ],
     "speedup_claimed": false
@@ -380,7 +380,7 @@
           "version": "0"
         },
         "readVersion": 1,
-        "timestamp": "2026-12-02 16:19:36.175000",
+        "timestamp": "2026-12-03 16:04:53.431000",
         "userId": null,
         "userMetadata": null,
         "userName": null,
@@ -395,7 +395,7 @@
         "notebook": null,
         "operation": "DELETE",
         "operationMetrics": {
-          "executionTimeMs": "1250",
+          "executionTimeMs": "1271",
           "numAddedBytes": "12540",
           "numAddedChangeFiles": "0",
           "numAddedFiles": "1",
@@ -406,14 +406,14 @@
           "numDeletionVectorsUpdated": "0",
           "numRemovedBytes": "12733",
           "numRemovedFiles": "1",
-          "rewriteTimeMs": "328",
-          "scanTimeMs": "920"
+          "rewriteTimeMs": "474",
+          "scanTimeMs": "796"
         },
         "operationParameters": {
           "predicate": "[\"(trip_id#27649 = SYN_T0001)\"]"
         },
         "readVersion": 0,
-        "timestamp": "2026-12-02 16:19:26.336000",
+        "timestamp": "2026-12-03 16:04:43.740000",
         "userId": null,
         "userMetadata": null,
         "userName": null,
@@ -437,7 +437,7 @@
           "partitionBy": "[]"
         },
         "readVersion": null,
-        "timestamp": "2026-12-02 16:19:22.036000",
+        "timestamp": "2026-12-03 16:04:39.557000",
         "userId": null,
         "userMetadata": null,
         "userName": null,
@@ -445,7 +445,7 @@
       }
     ]
   },
-  "run_id": "40a9083cba27421a99b016282b47f031",
+  "run_id": "70876e5b5fc7426d99c52bc692277976",
   "schema_rejection": {
     "after": {
       "business_digest": "9ed273a9cce59d6b26d3e82ab9db7474a6c3d5900e953fe25afabef9f2105ce2",
@@ -584,7 +584,7 @@
     "committed_table_unchanged": true,
     "exception_type": "AnalysisException",
     "kind": "schema",
-    "message_excerpt": "[_LEGACY_ERROR_TEMP_DELTA_0007] A schema mismatch detected when writing to the Delta table (Table ID: 877f6223-321a-499a-91de-a1864588bb31).\nTo enable schema migration using DataFrameWriter or DataStreamWriter, please set:\n'.option(\"mergeSchema\", \"true\")'.\nFor other operations, set the session configuration\nspark.databricks.delta.schema.autoMerge.enabled to \"true\". See the documentation\nspecific to the operation for details.\n\nTable schema:\nroot\n-- trip_id: string (nullable = true)\n-- driver_id: "
+    "message_excerpt": "[_LEGACY_ERROR_TEMP_DELTA_0007] A schema mismatch detected when writing to the Delta table (Table ID: 5ae36e1b-389d-4ab1-b0c3-5d03f1d9827b).\nTo enable schema migration using DataFrameWriter or DataStreamWriter, please set:\n'.option(\"mergeSchema\", \"true\")'.\nFor other operations, set the session configuration\nspark.databricks.delta.schema.autoMerge.enabled to \"true\". See the documentation\nspecific to the operation for details.\n\nTable schema:\nroot\n-- trip_id: string (nullable = true)\n-- driver_id: "
   },
   "scope": "DAY03_MAINTENANCE_ENGINE",
   "spark_version": "3.5.8",

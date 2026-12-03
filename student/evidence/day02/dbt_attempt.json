@@ -4,11 +4,11 @@
       "artifacts": [
         {
           "name": "manifest.json",
-          "sha256": "d62ed45118c1e5c83308f4f4e832e2d93a9ca2f7698a24543e7c43cd3376a6f4"
+          "sha256": "9e02dc316f01f5cefd1cdea31491ccff220d4f746405dc1d70a4ff7e0235e415"
         },
         {
           "name": "run_results.json",
-          "sha256": "e8fde7c410db062a281e8b49058753d11d61f7714f66a90a61f866c8bc3228bf"
+          "sha256": "20b6b2d5b60f7549414ba28bd4920f691879a1d3c1f6ca55b84b9a23acbcc207"
         }
       ],
       "command": [
@@ -16,7 +16,7 @@
         "--select",
         "path:models/staging"
       ],
-      "invocation_id": "0f6bfefc-7bc3-4669-bde2-0a3d538fe17c",
+      "invocation_id": "fa68404a-9ebd-495f-8140-8371226267b3",
       "phase": "base_stage",
       "results": 3,
       "target": "dbt/commands/base_stage/target",
@@ -26,11 +26,11 @@
       "artifacts": [
         {
           "name": "manifest.json",
-          "sha256": "ed0a824fe852b1cabb26351d48646c945c98baea43d45a6b68de8b6da2cacb8c"
+          "sha256": "29be4bf96ac243247ed6e9bf423cfbceaabe9925b22b8d50c4ca0c769061342b"
         },
         {
           "name": "run_results.json",
-          "sha256": "9db9b490c0659a4aece71a02af0420fd817d78756ab54f5a26290402f8f28338"
+          "sha256": "8c5afbfa2aa76f287cdfbf6ef6658c3150c602a719d7d90380790fff8b9fa9ef"
         }
       ],
       "command": [
@@ -40,7 +40,7 @@
         "--indirect-selection",
         "eager"
       ],
-      "invocation_id": "f0dd9054-f8c3-42f7-9477-623ca3d60edb",
+      "invocation_id": "f5caa415-d53c-42c7-bc8f-24e514eeb823",
       "phase": "base_gate",
       "results": 13,
       "target": "dbt/commands/base_gate/target",
@@ -50,14 +50,14 @@
       "artifacts": [
         {
           "name": "sources.json",
-          "sha256": "3355fa6f53cc50e2fb1a94a436c2e2d39094316c79ac3b8f084779b370459bf7"
+          "sha256": "2154439bc1b22448eb494fd506dbd4a58febef88e3c186a0e8e22b1a6702adf2"
         }
       ],
       "command": [
         "source",
         "freshness"
       ],
-      "invocation_id": "f8833e3b-9e52-40da-b943-8eaa6718e85b",
+      "invocation_id": "d1bb84b6-5207-4c22-90dd-f5ed4067dfa4",
       "phase": "base_freshness",
       "results": 3,
       "target": "dbt/commands/base_freshness/target",
@@ -67,17 +67,17 @@
       "artifacts": [
         {
           "name": "manifest.json",
-          "sha256": "2eeb2881cbfcc01a2e6a3463169da9af004f10dac515bd3a00c10a1ede03b4ca"
+          "sha256": "b776e01c45f11520ab558f5dfd08b7a79b1c71641c7a92d40a81e74ebaa031d9"
         },
         {
           "name": "run_results.json",
-          "sha256": "e3b9e38dc3ccb42cd0d3e0a299ad92e4a65839c1765fa09f3bf3672d273b4979"
+          "sha256": "8ed552906bbd94683dc87b00a6cbde083a7bc9f8d7cc8da2677fdcdec02ff1c7"
         }
       ],
       "command": [
         "build"
       ],
-      "invocation_id": "341f11bd-5d88-47cf-8ca7-5b55276b9ca1",
+      "invocation_id": "cdfdf475-eed1-4c7b-bd4b-98bba6d1d1ff",
       "phase": "base_build",
       "results": 29,
       "target": "dbt/commands/base_build/target",
@@ -87,11 +87,11 @@
       "artifacts": [
         {
           "name": "manifest.json",
-          "sha256": "ec7a36590dcdb29d690ed76818296d4bf0021761a1e0ec3c4aa017a821f625db"
+          "sha256": "777cb672dc2601d16286b8e6e83829380643436e7c744c5ec8c1238cc8ade69a"
         },
         {
           "name": "run_results.json",
-          "sha256": "0a5f88e7903df8ea6092491b5e172b2b1ba564f737911236360890cfe3e56adb"
+          "sha256": "46bef3fa3d15fae5f1d153204a02afef5eb321131a68be225febd1fcd2069c04"
         }
       ],
       "command": [
@@ -99,7 +99,7 @@
         "--select",
         "path:models/staging"
       ],
-      "invocation_id": "8cc57fc6-1394-49df-b347-a6288d56ce8b",
+      "invocation_id": "b8e6b78a-fb29-4934-904c-41b01682eced",
       "phase": "rerun_stage",
       "results": 3,
       "target": "dbt/commands/rerun_stage/target",
@@ -109,11 +109,11 @@
       "artifacts": [
         {
           "name": "manifest.json",
-          "sha256": "5f7b20eeae546d39cb1ef0b76bed3a77813cce0bc93fa104fa6f4916595a7bc2"
+          "sha256": "f4e79bc3c33fdb8cf2774a388f3190274af5f0c39ae7bf38a796985327470069"
         },
         {
           "name": "run_results.json",
-          "sha256": "c8c2ef7d946c7b94bfe0b209da19e23774a4a986e03e5983e8589525ecad0b47"
+          "sha256": "a691ce760220129be38ec7f76d4de2136d3b6218d7756654404a7f29aef4c28e"
         }
       ],
       "command": [
@@ -123,7 +123,7 @@
         "--indirect-selection",
         "eager"
       ],
-      "invocation_id": "e246466a-e54f-406a-9304-4a33cc5a513f",
+      "invocation_id": "61f58b0e-c1c7-4a04-b2c5-064f3acb009e",
       "phase": "rerun_gate",
       "results": 13,
       "target": "dbt/commands/rerun_gate/target",
@@ -133,14 +133,14 @@
       "artifacts": [
         {
           "name": "sources.json",
-          "sha256": "76d30ff2353b2ad5702225610a9d847c728b5343deccce9f70d0b5fdd541a0bf"
+          "sha256": "5076716dee42e702f8ada0a16415b02673cb6a9371418f4a9a505b7be25952b1"
         }
       ],
       "command": [
         "source",
         "freshness"
       ],
-      "invocation_id": "e2d51489-a29a-47fc-864d-0f137866a003",
+      "invocation_id": "06523bdb-d0b6-45ce-94af-78d2c4c62cc9",
       "phase": "rerun_freshness",
       "results": 3,
       "target": "dbt/commands/rerun_freshness/target",
@@ -150,17 +150,17 @@
       "artifacts": [
         {
           "name": "manifest.json",
-          "sha256": "a1bd8d72351bec27aeaa881e2b36c4e90ed0dc2a0f683b122138167248fb70a5"
+          "sha256": "01d1f6ca5aee7276f310ffa8d8a0e9baf754da80fe64fa93d5d9e695505e4d54"
         },
         {
           "name": "run_results.json",
-          "sha256": "fbff4d258ee59d7adf9565a01ff728c03a256e931192c87face89d9e1bfa80bd"
+          "sha256": "58af964412a20d3dbaf24d94ed0bb9f68e90cf42e598bf4d86168c94f8b3724f"
         }
       ],
       "command": [
         "build"
       ],
-      "invocation_id": "516081b4-1626-4c40-8379-eda43fbcca47",
+      "invocation_id": "d379bc65-64a2-45a2-b5f1-6d7b4e023a8b",
       "phase": "rerun_build",
       "results": 29,
       "target": "dbt/commands/rerun_build/target",
@@ -170,11 +170,11 @@
       "artifacts": [
         {
           "name": "manifest.json",
-          "sha256": "7c350c32072684744c52c2dac1aa7dc10b0dffec27217931db4bf57fafc67b38"
+          "sha256": "87e32c72366d1eb6fb29299171c6dcb9b7ca2eb1cf3afb6db888fcc7e895b80f"
         },
         {
           "name": "run_results.json",
-          "sha256": "8f770e060456324747ef4497f7d4ad7932862627fdb8faec3f7d5890f7056f35"
+          "sha256": "c6a477d486049b086c592b3d8e9e92720addcd82f89278c822da8616195f2414"
         }
       ],
       "command": [
@@ -182,7 +182,7 @@
         "--select",
         "path:models/staging"
       ],
-      "invocation_id": "be58ddc5-d646-43bb-84db-9d2d605b4768",
+      "invocation_id": "e48455e0-f71e-4cbb-81b1-2eb99f578ce4",
       "phase": "late_stage",
       "results": 3,
       "target": "dbt/commands/late_stage/target",
@@ -192,11 +192,11 @@
       "artifacts": [
         {
           "name": "manifest.json",
-          "sha256": "b215c793dcaacdf86684e902a24721d3ec6918152e3c526d7c56e433115947fb"
+          "sha256": "a7cdc7e8f7de23ee52e636a6e7027189657036481928005041c4f65149c21a93"
         },
         {
           "name": "run_results.json",
-          "sha256": "488c91644a3834e4eab5e124a1f24e08f27a031555e4020d9cf39f861ba4c6ed"
+          "sha256": "c6ef01eae47e471ce5695a6d8c228b7098e8b00224c060e67a57f65da29f00c4"
         }
       ],
       "command": [
@@ -206,7 +206,7 @@
         "--indirect-selection",
         "eager"
       ],
-      "invocation_id": "1da8d1d0-8774-4fd7-8f53-c4b26648a988",
+      "invocation_id": "10b3ce5b-1596-4978-8cf0-2f4e25807866",
       "phase": "late_gate",
       "results": 13,
       "target": "dbt/commands/late_gate/target",
@@ -216,14 +216,14 @@
       "artifacts": [
         {
           "name": "sources.json",
-          "sha256": "a04463cb40b1cf1c837a7b220743a57c8c6712043e34127535279a2ae7d00232"
+          "sha256": "654a602d3588bc4d6ef13935798632a1c4cf3446e98647b37d579caa128e65b2"
         }
       ],
       "command": [
         "source",
         "freshness"
       ],
-      "invocation_id": "249aa65e-ba10-4212-b35b-be87011af832",
+      "invocation_id": "a1f7640e-933e-4b4f-9423-fa0d75d2cf0c",
       "phase": "late_freshness",
       "results": 3,
       "target": "dbt/commands/late_freshness/target",
@@ -233,17 +233,17 @@
       "artifacts": [
         {
           "name": "manifest.json",
-          "sha256": "d6a7f6cb8a3e4b5adf195a783488ce58b3f68e258a9c55fc894f2109843bef03"
+          "sha256": "f37f8d733d76fd0c0c22da1240d6580e3c191a06720128e11097eaa2b57076a6"
         },
         {
           "name": "run_results.json",
-          "sha256": "10429cce84262d613f2465483f4fcf74be54aa885394267b1bcd87998d44de7f"
+          "sha256": "f8e8e6a58e2e65608799130c641382723f53afe545b64ac92ad6e258366272bb"
         }
       ],
       "command": [
         "build"
       ],
-      "invocation_id": "b3ab6a6e-7aca-4e51-944c-4152a3594a13",
+      "invocation_id": "9a6217e1-4606-4d45-a9b1-d5407eb6dade",
       "phase": "late_build",
       "results": 29,
       "target": "dbt/commands/late_build/target",
@@ -253,11 +253,11 @@
       "artifacts": [
         {
           "name": "manifest.json",
-          "sha256": "1b7190d3b25180d6466e0987f66472da7dcaa2ac458b1effa6ae1e4ffd0abb83"
+          "sha256": "83f697e6c9f1f038905e66f870fc212d637ff7cdc126b71667133efd842e73e5"
         },
         {
           "name": "run_results.json",
-          "sha256": "73e0bf2ed1211072b8d7a5ac8c2c19746091de513a6192c753b9b16c8c9064d2"
+          "sha256": "ce4a59363d38160407e4158b32b7007447218230b0d167e6779024f2735fc0d6"
         }
       ],
       "command": [
@@ -265,7 +265,7 @@
         "--select",
         "path:models/staging"
       ],
-      "invocation_id": "0a43c213-5f79-4b82-bb9e-fa9c344a12d9",
+      "invocation_id": "fb165029-48f7-48f6-bbf9-320912e4a572",
       "phase": "late_replay_stage",
       "results": 3,
       "target": "dbt/commands/late_replay_stage/target",
@@ -275,11 +275,11 @@
       "artifacts": [
         {
           "name": "manifest.json",
-          "sha256": "d1ce40b9b6ff9b3b6f8e8af6eb3762d31c61e243d98f3a6581197425f73fdcf8"
+          "sha256": "28553a3d2c42ad2b43320e7e8319a2bd840cb6168c4a78097c92bc68f4009682"
         },
         {
           "name": "run_results.json",
-          "sha256": "2d2b7bd208765cb827d5d8bf1800f0842d5e660c8e4ace8285e972c39ec6c8fe"
+          "sha256": "c70def6da9a37267cfe98219cd9c357689b4c341676d2a2c5e7559d649fe2060"
         }
       ],
       "command": [
@@ -289,7 +289,7 @@
         "--indirect-selection",
         "eager"
       ],
-      "invocation_id": "71146c90-1130-422e-a617-84c1ea2f5ff8",
+      "invocation_id": "02fdbeca-03a6-4b81-b499-3218eefd6f4c",
       "phase": "late_replay_gate",
       "results": 13,
       "target": "dbt/commands/late_replay_gate/target",
@@ -299,14 +299,14 @@
       "artifacts": [
         {
           "name": "sources.json",
-          "sha256": "e77e511f6f34008c5765253318c2d30d5cc75beb03760d4a5cac4c0246f61339"
+          "sha256": "d9b7abf515ae618d80d037f6881f7fbdd105708fc3189f6e7a97c069f5fcad6e"
         }
       ],
       "command": [
         "source",
         "freshness"
       ],
-      "invocation_id": "36a2b95a-b06a-419c-94c8-9589bb53d0df",
+      "invocation_id": "ba8837ee-f2f5-462d-90c9-e2497fe721ac",
       "phase": "late_replay_freshness",
       "results": 3,
       "target": "dbt/commands/late_replay_freshness/target",
@@ -316,24 +316,24 @@
       "artifacts": [
         {
           "name": "manifest.json",
-          "sha256": "67fa096e464b047633b3bbee92fa03e8af33cd8a8b171d93b9029c526c1a1081"
+          "sha256": "a41ab071d89905e40265181319705ca6a3ad9552db9d6c8a7593cdb2ba31cebf"
         },
         {
           "name": "run_results.json",
-          "sha256": "4d77829a3466322bee0439dbbf23745d5a1866d7bbe9eb632147e6b53dbe9862"
+          "sha256": "760ad721debc1bf7112d4ff086b2b232ed82aa4bb4b973b7ab3097f9da5bda7a"
         }
       ],
       "command": [
         "build"
       ],
-      "invocation_id": "ec7e4bda-8d78-440c-a557-de5fec9083bb",
+      "invocation_id": "9000b6c5-e167-446a-981d-e993c1b591a6",
       "phase": "late_replay_build",
       "results": 29,
       "target": "dbt/commands/late_replay_build/target",
       "warning_count": 0
     },
     {
-      "catalog_sha256": "279d73a42efc803a45d4940530e83b8cad3c9efd8d8e3106764c511356d3d365",
+      "catalog_sha256": "51ffc9723825c410ba271967a05b53cf0718e3c5a115b59ab51be43cd2d02e58",
       "command": [
         "docs",
         "generate"
@@ -381,37 +381,37 @@
     "scope": "DBT_DEPENDENCY_PREFLIGHT_ONLY",
     "status": "DEPENDENCIES_PRESENT_ENGINE_NOT_TESTED"
   },
-  "finished_at": "2026-12-02T16:16:47.223321+00:00",
+  "finished_at": "2026-12-03T16:01:59.590181+00:00",
   "implementation_sha256": "92f61ee89c2a1763d3ee951ff3c6092191d0aabcaf9c7f56a7fced0a2fa4f2ab",
   "include_correction": false,
-  "input_bronze_report_sha256": "2dcb816bf37e58f50093a11da4a26c0e6ccc6cebb4a824077dd05b1923dc51ee",
-  "input_workspace": "outputs/day01_bronze_yhpdwdmc",
+  "input_bronze_report_sha256": "24c7969169499b35e031655899e379baa9388232b8101f5432c85c2f12dd21df",
+  "input_workspace": "outputs/day01_bronze_3w2uirki",
   "phases": [
     {
       "business_digest": "436a9e8c4f7b17834b9170a77284f99176d913092d73d69d03e457100e6f423e",
       "delta_artifacts": {
         "commits": [
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000000.json",
-            "sha256": "f38c45693b8375bed8c9cf594c23520932ba539a0cf0704fe30ddb4b4232f856"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000000.json",
+            "sha256": "fb65f888266190342b119004ca7dcd1ea82b0be4a897ba62316d3dbba740ebd0"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000001.json",
-            "sha256": "55f4ea23665560bc0971838ac8ba00768bb7650ef7f492ab591d64405245dbb0"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000001.json",
+            "sha256": "d993b0da61610f2d0d0abdd7856322188f7e129aa4f10ad1e8ee54092300aa85"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000002.json",
-            "sha256": "c74a1b1f19cb01d4b93a46a0a8118b432f3d5cb5d972684fa6707395c98b5118"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000002.json",
+            "sha256": "d5e6093b6acefcba78597487bee189a7bc658d97dc745edd3c69109d41d3a3c8"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000003.json",
-            "sha256": "1eab752d14aa5631264093b642cfdb8703e6cca2b6acd284d87b7cd3ef466777"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000003.json",
+            "sha256": "6fd5395a869fb57d79cf99c2925accf544dfceb24c1aa7b254bb3a58228af3ad"
           }
         ],
         "data_files": [
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/part-00000-cb1e0977-51ca-412b-8021-b21a311aba59-c000.snappy.parquet",
-            "sha256": "60f8ccb55ffbef52d354795615a802d8c0ec1e116bdf7da89979b826795b0679"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/part-00000-bd522b76-465c-4dce-8cdf-5d92985fdac4-c000.snappy.parquet",
+            "sha256": "dc0158a4cd1697736ffa2f051d25559f8b05ce0bb76d4fad436b70f7d9b650fb"
           }
         ]
       },
@@ -427,42 +427,42 @@
       "delta_artifacts": {
         "commits": [
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000000.json",
-            "sha256": "f38c45693b8375bed8c9cf594c23520932ba539a0cf0704fe30ddb4b4232f856"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000000.json",
+            "sha256": "fb65f888266190342b119004ca7dcd1ea82b0be4a897ba62316d3dbba740ebd0"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000001.json",
-            "sha256": "55f4ea23665560bc0971838ac8ba00768bb7650ef7f492ab591d64405245dbb0"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000001.json",
+            "sha256": "d993b0da61610f2d0d0abdd7856322188f7e129aa4f10ad1e8ee54092300aa85"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000002.json",
-            "sha256": "c74a1b1f19cb01d4b93a46a0a8118b432f3d5cb5d972684fa6707395c98b5118"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000002.json",
+            "sha256": "d5e6093b6acefcba78597487bee189a7bc658d97dc745edd3c69109d41d3a3c8"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000003.json",
-            "sha256": "1eab752d14aa5631264093b642cfdb8703e6cca2b6acd284d87b7cd3ef466777"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000003.json",
+            "sha256": "6fd5395a869fb57d79cf99c2925accf544dfceb24c1aa7b254bb3a58228af3ad"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000004.json",
-            "sha256": "31a3aad47d368a2c54c7256efaddcd56ceee5389313e2817650f0011c7a7c918"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000004.json",
+            "sha256": "16c91b42b3873ec5943440bc23c9c4ca7dc2ac650e0e28d27a43219a0a5d0ffd"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000005.json",
-            "sha256": "03dd0ec7edb4ff4cdfb7ff70d3082f5bbbaaab2d8db08f4f8e58408812a6bf38"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000005.json",
+            "sha256": "1b40559c4e17bea74e390c4e008114f56f80773025a9a7fb48f5a681548d64e8"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000006.json",
-            "sha256": "9d68cb225d72fa081f3284f48078c211df2002b6ac522a7adb646e912b0991fc"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000006.json",
+            "sha256": "13673829d7efc09f1ef620af0a1431045b9897af1c8ad112c67ea48b318c2abd"
           }
         ],
         "data_files": [
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/part-00000-cb1e0977-51ca-412b-8021-b21a311aba59-c000.snappy.parquet",
-            "sha256": "60f8ccb55ffbef52d354795615a802d8c0ec1e116bdf7da89979b826795b0679"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/part-00000-73465501-f27f-4f13-b529-66584eb46993-c000.snappy.parquet",
+            "sha256": "72a4a02ed041f22349bb23801915bef24cd38ae7f4892e4fc060ffc8046f5920"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/part-00000-e991d4d6-89a6-4325-9491-5d9a9d1425c3-c000.snappy.parquet",
-            "sha256": "72a4a02ed041f22349bb23801915bef24cd38ae7f4892e4fc060ffc8046f5920"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/part-00000-bd522b76-465c-4dce-8cdf-5d92985fdac4-c000.snappy.parquet",
+            "sha256": "dc0158a4cd1697736ffa2f051d25559f8b05ce0bb76d4fad436b70f7d9b650fb"
           }
         ]
       },
@@ -478,66 +478,66 @@
       "delta_artifacts": {
         "commits": [
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000000.json",
-            "sha256": "f38c45693b8375bed8c9cf594c23520932ba539a0cf0704fe30ddb4b4232f856"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000000.json",
+            "sha256": "fb65f888266190342b119004ca7dcd1ea82b0be4a897ba62316d3dbba740ebd0"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000001.json",
-            "sha256": "55f4ea23665560bc0971838ac8ba00768bb7650ef7f492ab591d64405245dbb0"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000001.json",
+            "sha256": "d993b0da61610f2d0d0abdd7856322188f7e129aa4f10ad1e8ee54092300aa85"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000002.json",
-            "sha256": "c74a1b1f19cb01d4b93a46a0a8118b432f3d5cb5d972684fa6707395c98b5118"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000002.json",
+            "sha256": "d5e6093b6acefcba78597487bee189a7bc658d97dc745edd3c69109d41d3a3c8"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000003.json",
-            "sha256": "1eab752d14aa5631264093b642cfdb8703e6cca2b6acd284d87b7cd3ef466777"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000003.json",
+            "sha256": "6fd5395a869fb57d79cf99c2925accf544dfceb24c1aa7b254bb3a58228af3ad"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000004.json",
-            "sha256": "31a3aad47d368a2c54c7256efaddcd56ceee5389313e2817650f0011c7a7c918"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000004.json",
+            "sha256": "16c91b42b3873ec5943440bc23c9c4ca7dc2ac650e0e28d27a43219a0a5d0ffd"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000005.json",
-            "sha256": "03dd0ec7edb4ff4cdfb7ff70d3082f5bbbaaab2d8db08f4f8e58408812a6bf38"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000005.json",
+            "sha256": "1b40559c4e17bea74e390c4e008114f56f80773025a9a7fb48f5a681548d64e8"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000006.json",
-            "sha256": "9d68cb225d72fa081f3284f48078c211df2002b6ac522a7adb646e912b0991fc"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000006.json",
+            "sha256": "13673829d7efc09f1ef620af0a1431045b9897af1c8ad112c67ea48b318c2abd"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000007.json",
-            "sha256": "82ce5e151499d0c3474cf8158d4ac4c7d8964643f7ed067af68d0035051bf62f"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000007.json",
+            "sha256": "f0a47ca5f1e937acfccd6af71c96d87414e22a00c2a6e6e048427e3e4a8aaa83"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000008.json",
-            "sha256": "e88f5e67cbe9a2fbaa0a5876a802e25f6c35744c7c8303e303975cf4e5600ad7"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000008.json",
+            "sha256": "998c37096245f905b8afcd203c71ab1465f22dfa3cb7f41f43237b719345c0a1"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000009.json",
-            "sha256": "1235d59dc471c984390a8a3dc6e1629ad821c1b150ef6229fa131312ca127b43"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000009.json",
+            "sha256": "075ccd68a308d27a5a371845aa1112bab02a2c7e0e8a5908d52b2f774bd3671a"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000010.json",
-            "sha256": "6e3861591cd99f9e23d7a1c84f81ec88e6592a33c4a4031ad939cfea47b28d5f"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000010.json",
+            "sha256": "0f8e96bb26f0a9448d3ba229890f401bd7386b5895f4a38dce0087e8f3273bb3"
           }
         ],
         "data_files": [
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000010.checkpoint.parquet",
-            "sha256": "b03bd7684f45cb84c2cdb68f701d28595ffc17b231a250bda997b24247ca45c9"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000010.checkpoint.parquet",
+            "sha256": "ff7347358a23fc78999dd395999d9c8f6d376a4791b7ef95077c87804a794fe0"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/part-00000-7d107ee3-7321-48b1-b1c2-f104ca140d34-c000.snappy.parquet",
-            "sha256": "01111b3351bbbcf8684ecdb1b12afd7f76c0622d6b07ebd1d61f2573cb6261f7"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/part-00000-5ea1958c-6737-463e-977f-734d6e3143a6-c000.snappy.parquet",
+            "sha256": "23cc800cddd77ec151aca18f07310b9fdb2a448995d1c19ca5941346c06f03d6"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/part-00000-cb1e0977-51ca-412b-8021-b21a311aba59-c000.snappy.parquet",
-            "sha256": "60f8ccb55ffbef52d354795615a802d8c0ec1e116bdf7da89979b826795b0679"
-          },
-          {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/part-00000-e991d4d6-89a6-4325-9491-5d9a9d1425c3-c000.snappy.parquet",
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/part-00000-73465501-f27f-4f13-b529-66584eb46993-c000.snappy.parquet",
             "sha256": "72a4a02ed041f22349bb23801915bef24cd38ae7f4892e4fc060ffc8046f5920"
+          },
+          {
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/part-00000-bd522b76-465c-4dce-8cdf-5d92985fdac4-c000.snappy.parquet",
+            "sha256": "dc0158a4cd1697736ffa2f051d25559f8b05ce0bb76d4fad436b70f7d9b650fb"
           }
         ]
       },
@@ -553,82 +553,82 @@
       "delta_artifacts": {
         "commits": [
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000000.json",
-            "sha256": "f38c45693b8375bed8c9cf594c23520932ba539a0cf0704fe30ddb4b4232f856"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000000.json",
+            "sha256": "fb65f888266190342b119004ca7dcd1ea82b0be4a897ba62316d3dbba740ebd0"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000001.json",
-            "sha256": "55f4ea23665560bc0971838ac8ba00768bb7650ef7f492ab591d64405245dbb0"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000001.json",
+            "sha256": "d993b0da61610f2d0d0abdd7856322188f7e129aa4f10ad1e8ee54092300aa85"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000002.json",
-            "sha256": "c74a1b1f19cb01d4b93a46a0a8118b432f3d5cb5d972684fa6707395c98b5118"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000002.json",
+            "sha256": "d5e6093b6acefcba78597487bee189a7bc658d97dc745edd3c69109d41d3a3c8"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000003.json",
-            "sha256": "1eab752d14aa5631264093b642cfdb8703e6cca2b6acd284d87b7cd3ef466777"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000003.json",
+            "sha256": "6fd5395a869fb57d79cf99c2925accf544dfceb24c1aa7b254bb3a58228af3ad"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000004.json",
-            "sha256": "31a3aad47d368a2c54c7256efaddcd56ceee5389313e2817650f0011c7a7c918"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000004.json",
+            "sha256": "16c91b42b3873ec5943440bc23c9c4ca7dc2ac650e0e28d27a43219a0a5d0ffd"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000005.json",
-            "sha256": "03dd0ec7edb4ff4cdfb7ff70d3082f5bbbaaab2d8db08f4f8e58408812a6bf38"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000005.json",
+            "sha256": "1b40559c4e17bea74e390c4e008114f56f80773025a9a7fb48f5a681548d64e8"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000006.json",
-            "sha256": "9d68cb225d72fa081f3284f48078c211df2002b6ac522a7adb646e912b0991fc"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000006.json",
+            "sha256": "13673829d7efc09f1ef620af0a1431045b9897af1c8ad112c67ea48b318c2abd"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000007.json",
-            "sha256": "82ce5e151499d0c3474cf8158d4ac4c7d8964643f7ed067af68d0035051bf62f"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000007.json",
+            "sha256": "f0a47ca5f1e937acfccd6af71c96d87414e22a00c2a6e6e048427e3e4a8aaa83"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000008.json",
-            "sha256": "e88f5e67cbe9a2fbaa0a5876a802e25f6c35744c7c8303e303975cf4e5600ad7"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000008.json",
+            "sha256": "998c37096245f905b8afcd203c71ab1465f22dfa3cb7f41f43237b719345c0a1"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000009.json",
-            "sha256": "1235d59dc471c984390a8a3dc6e1629ad821c1b150ef6229fa131312ca127b43"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000009.json",
+            "sha256": "075ccd68a308d27a5a371845aa1112bab02a2c7e0e8a5908d52b2f774bd3671a"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000010.json",
-            "sha256": "6e3861591cd99f9e23d7a1c84f81ec88e6592a33c4a4031ad939cfea47b28d5f"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000010.json",
+            "sha256": "0f8e96bb26f0a9448d3ba229890f401bd7386b5895f4a38dce0087e8f3273bb3"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000011.json",
-            "sha256": "6869598c4d63a30a80b187197c165787b33b2afb8fe69e13f34d96b011f6fa55"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000011.json",
+            "sha256": "4001d717df96f24afb7c6b94e9013ee9035d2f64b66801d81352ae7cc9c1da05"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000012.json",
-            "sha256": "183e1b19d37559da7fc278776aa0a1c0284a88273966aca0b4d467ffe05fe6ce"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000012.json",
+            "sha256": "e395a5323ef3af896c2590ca10a3bb150cb89c3dec16f7742490258f11c08935"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000013.json",
-            "sha256": "fbca803fcd1a9b8f85576ff06bee1e6f27c6e2f2c80181efc4861e6723b9cf93"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000013.json",
+            "sha256": "17e9a951a7c23577d97605acdfe424ef9d0dd3b32c1e0a3b10621990dd12ff1f"
           }
         ],
         "data_files": [
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/_delta_log/00000000000000000010.checkpoint.parquet",
-            "sha256": "b03bd7684f45cb84c2cdb68f701d28595ffc17b231a250bda997b24247ca45c9"
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/_delta_log/00000000000000000010.checkpoint.parquet",
+            "sha256": "ff7347358a23fc78999dd395999d9c8f6d376a4791b7ef95077c87804a794fe0"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/part-00000-502047fb-a695-4449-8323-17757f158497-c000.snappy.parquet",
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/part-00000-5ea1958c-6737-463e-977f-734d6e3143a6-c000.snappy.parquet",
+            "sha256": "23cc800cddd77ec151aca18f07310b9fdb2a448995d1c19ca5941346c06f03d6"
+          },
+          {
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/part-00000-73465501-f27f-4f13-b529-66584eb46993-c000.snappy.parquet",
             "sha256": "72a4a02ed041f22349bb23801915bef24cd38ae7f4892e4fc060ffc8046f5920"
           },
           {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/part-00000-7d107ee3-7321-48b1-b1c2-f104ca140d34-c000.snappy.parquet",
-            "sha256": "01111b3351bbbcf8684ecdb1b12afd7f76c0622d6b07ebd1d61f2573cb6261f7"
-          },
-          {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/part-00000-cb1e0977-51ca-412b-8021-b21a311aba59-c000.snappy.parquet",
-            "sha256": "60f8ccb55ffbef52d354795615a802d8c0ec1e116bdf7da89979b826795b0679"
-          },
-          {
-            "path": "dbt/catalog/masar_dbt_063e6eea81ce4870/silver_trips/part-00000-e991d4d6-89a6-4325-9491-5d9a9d1425c3-c000.snappy.parquet",
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/part-00000-9bb91fcc-d678-4199-8cd1-de1e84d75db0-c000.snappy.parquet",
             "sha256": "72a4a02ed041f22349bb23801915bef24cd38ae7f4892e4fc060ffc8046f5920"
+          },
+          {
+            "path": "dbt/catalog/masar_dbt_b616cf5cbe324cc6/silver_trips/part-00000-bd522b76-465c-4dce-8cdf-5d92985fdac4-c000.snappy.parquet",
+            "sha256": "dc0158a4cd1697736ffa2f051d25559f8b05ce0bb76d4fad436b70f7d9b650fb"
           }
         ]
       },
@@ -640,9 +640,9 @@
       "total_fare_sar": "1875.60"
     }
   ],
-  "process_id": 2726,
+  "process_id": 2613,
   "reprocess_all": false,
-  "run_id": "063e6eea81ce4870b0a19a9eeb184dd5",
+  "run_id": "b616cf5cbe324cc6b36eebc3e27f3007",
   "scope": "DBT_RUNTIME_ATTEMPT",
   "source_copy": {
     "artifacts": {
@@ -650,13 +650,13 @@
         "commits": [
           {
             "path": "mini_lakehouse/bronze/drivers/_delta_log/00000000000000000000.json",
-            "sha256": "aef02cac450570f79cfaa348ff97c5ac2bef493a1c1d3ccf575a728b041467da"
+            "sha256": "f9ca16b1dbd1c01f37a0f76b740815097a9744b4bfe341747650b2f404c747d8"
           }
         ],
         "data_files": [
           {
-            "path": "mini_lakehouse/bronze/drivers/part-00000-106602c7-48a4-4314-84f6-69a06cb088f0-c000.snappy.parquet",
-            "sha256": "2982ece75dbc8a5a20eae7d8a5ce912d44604581121d7f147cb4cef93b5da4bd"
+            "path": "mini_lakehouse/bronze/drivers/part-00000-b6397aed-8365-4457-9b2e-82b220e01ffb-c000.snappy.parquet",
+            "sha256": "dc32d559dd81104d697ae8f00eaf8861df89c59f8a7778541c71f125973d727c"
           }
         ]
       },
@@ -664,13 +664,13 @@
         "commits": [
           {
             "path": "mini_lakehouse/bronze/gps_events/_delta_log/00000000000000000000.json",
-            "sha256": "4def0746b45ba9415529585657d48cd79a362d4e8a02ea7ff77816a9f8dbffb8"
+            "sha256": "7535da66b688b0cc8ca54f412661dae3786a898e5371ee222727a96068f3efc2"
           }
         ],
         "data_files": [
           {
-            "path": "mini_lakehouse/bronze/gps_events/part-00000-20559a73-95c8-405f-9ede-e016315d2cb1-c000.snappy.parquet",
-            "sha256": "485e934720c76f58c38c162d034a5ac707746d75699d066f7f106b5681ec30c4"
+            "path": "mini_lakehouse/bronze/gps_events/part-00000-d55f819a-9b4b-4afa-b23f-e3cd3c002e7c-c000.snappy.parquet",
+            "sha256": "4fd1794be3361b935574d61514cdb7f84c503f24726fe7d1e8610610dba538a0"
           }
         ]
       },
@@ -678,21 +678,21 @@
         "commits": [
           {
             "path": "mini_lakehouse/bronze/trips/_delta_log/00000000000000000000.json",
-            "sha256": "894530df8ea78317c6909e2b9fce4bd4ec8257e12fb4758b2a890810cc9d0cd3"
+            "sha256": "2a84863b5a8430cfeea4d84477962b9de24db8d729b7b33fd5f9411cbd9cfca3"
           },
           {
             "path": "mini_lakehouse/bronze/trips/_delta_log/00000000000000000001.json",
-            "sha256": "f10d3f8650d23c0cb97970366847779b2f177e6c476b7de8bfb1736640911455"
+            "sha256": "46a3c0e48157bfa506163eb77b87d73b028dbf72f4ab78fee0a4bf3776c2173c"
           }
         ],
         "data_files": [
           {
-            "path": "mini_lakehouse/bronze/trips/part-00000-6a1d9e17-fc4c-4e04-a6fd-596f260fd342-c000.snappy.parquet",
-            "sha256": "d4ac4c008a57dd381af5db354635b12b92d4989a39d2db860e1623adddc53898"
+            "path": "mini_lakehouse/bronze/trips/part-00000-76ac938a-0831-4e6c-950f-8ea3bbd65941-c000.snappy.parquet",
+            "sha256": "25a4bc789f6c92a4c71ed8740d54c83fa9d4681b42ba017572de0ddbb3403977"
           },
           {
-            "path": "mini_lakehouse/bronze/trips/part-00000-d6fc8bab-0c4f-4873-a9bc-0a4b2626b80a-c000.snappy.parquet",
-            "sha256": "a06d8284464b95c6a06550b1b344aaa0fafbd0db4bdf0feeaf30906a864965df"
+            "path": "mini_lakehouse/bronze/trips/part-00000-a23ff2ff-0391-4987-b7c2-fb1057347105-c000.snappy.parquet",
+            "sha256": "3913f737fdb9fbd4e53fee00d6b3c7d4fd7c700055b95596bdb22ca185330cc6"
           }
         ]
       }
@@ -733,6 +733,6 @@
     "scope": "DAY01_BRONZE_ENGINE",
     "spark_version": "3.5.8"
   },
-  "started_at": "2026-12-02T16:13:28.390314+00:00",
+  "started_at": "2026-12-03T15:58:35.753506+00:00",
   "status": "PASSED_DBT_NATIVE"
 }
